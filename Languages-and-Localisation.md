@@ -17,7 +17,7 @@ Once you have your tool of choice and have opened the `Stringtable.xml` you will
 
 --- 
 
-For this example I will use the Version number of Antistasi, as this changes frequently and requires manual 
+For this example I will use the Version number of Antistasi, as this changes frequently and requires manual adjustment each release.
 
 ```XML
     <Container>
