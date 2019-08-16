@@ -51,7 +51,8 @@ Currently our version will display the following to all game clients, regardless
 
 Our version example is currently: 
 ```XML
-<Original>1.4c2.0</Original>```
+<Original>1.4c2.0</Original>
+```
 
 Adding an English localisation can be done with:
 ```XML
@@ -59,6 +60,17 @@ Adding an English localisation can be done with:
 <English>1.4c2.0.6</English>
 ```
 Now when this is loaded, for all English game clients the version will show `1.4c2.0.6`. Other clients will show `1.4c2.0`.
+
+Our example now looks like this.
+
+```XML
+    <Container>
+      <Key ID="STR_antistasi_credits_generic_version_text">
+        <Original>1.4c2.0</Original>
+        <English>1.4c2.0.6</English>
+      </Key>
+    </Container>
+```
 
 ##### Note: [There are a limited selection of supported languages for localisation.](https://community.bistudio.com/wiki/Stringtable.xml#Supported_languages)
 ---
