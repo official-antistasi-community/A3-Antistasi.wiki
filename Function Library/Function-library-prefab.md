@@ -21,4 +21,8 @@ Alternative Syntax 1: (as syntax)
 
 Alternative Syntax 2: (as syntax)
 
-Returns: Number : What does this return value means
+Returns: Number : What does this return value mean
+
+### Additional info
+
+Further info on this function
