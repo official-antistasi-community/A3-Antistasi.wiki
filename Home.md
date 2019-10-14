@@ -20,6 +20,12 @@ For localisation instructions hit:
 
 ***
 
+For porting instructions see:
+
+[Porting Instructions](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Porting-Instructions)
+
+***
+
 The code documentary can be found here:
 
 [Function library](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Functions-library)

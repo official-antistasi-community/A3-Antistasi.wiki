@@ -4,15 +4,12 @@ changes Antistasi to his personal mission. It will be filled slowly by the
 official dev team. If you want to contribute to this wiki, contact us on discord.
 
 ## Read this library
-This wiki is seperated by the folders the main Antistasi mission is having
+The library will be structured like the original code is. So if you have any file
+in the code, you can easily find it by navigating the folder structure.
+
+***
 ## Write this library
 
-# Public functions
-## AI
-## Create
-## General
 
-# Private functions
-## AI
-## Create
-## General
+***
+# Files
