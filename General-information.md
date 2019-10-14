@@ -23,3 +23,15 @@ Yes, we provide two official server to play on for anyone. These are moderated a
 ## The mission mentions something about membership, what does this mean?
 
 Antistasi features a member system to avoid trolling on official or private servers. A member is granted rights, a non-member or guest is not having, including access to limited weapons, access to the commander slot and much more. If you want to play without the membership feature, you can deactivate it in the mission parameters.
+
+## Do I have to pay to become a member?
+
+**NO**. The server admin can grant anyone member status and you can disable the feature on your server if you trust all players on the server. Membership on the official server will be granted to you, if you are a regular visitor to the official server and behave like we expect members to behave. If you are recommended by another member, the admins will decide whether you become a member or not. If you enter a server on which you have to pay to become a member, do not do it! It is against ArmA 3 TOS and there is a high chance that server will be forced to shut down in the future.
+
+## Does membership on the official server grants me any other benefits?
+
+Yes, once you are a member, you get a vote in the Antistasi development and therefor can decide which path Antistasi will take. Also you get access to beta test of newer version and member only events
+
+## I am no member, but I would still like to help the development.
+
+We are always happy about help, pick an issue from the page and solve it. Contact the dev team on discord or leave a message for us here, if you want to talk to us. If you contribute to the code we may also reach out to you and offer you a position in the official dev team. However, if you offer a feature that is not an issue and not discussed with us, we reserve the right to reject any PR or code, that does not fit our vision of Antistasi.
