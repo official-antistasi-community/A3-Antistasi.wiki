@@ -10,7 +10,7 @@ you have.
 
 For general information and FAQs go to:
 
-Currently not working
+[General information](https://github.com/official-antistasi-community/A3-Antistasi/wiki/General-information)
 
 ***
 
