@@ -1,4 +1,4 @@
-# Welcome to the A3-Antistasi-1.4 wiki!
+# Welcome to the Antistasi wiki!
 
 This wiki will contain the needed information for everyone of you. If you work on
 the code or just enjoying the mission, here you find the answer for most question
