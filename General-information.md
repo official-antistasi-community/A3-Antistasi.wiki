@@ -10,7 +10,7 @@ You can get Antistasi here on the Github release page (Add the link) or from the
 
 ## How much does Antistasi cost?
  
-**NOTHING**. Antistasi is completely free for everyone. You don't need to pay for this mission nor it's subcomponents. ArmA 3 however is required and a charged software for which you to pay. This has nothing to do with Antistasi or the Antistasi Community itself.
+**NOTHING**. Antistasi is completely free for everyone. You don't need to pay for this mission nor it's subcomponents. ArmA 3 however is required and a charged software for which you have to pay. This has nothing to do with Antistasi or the Antistasi Community itself.
 
 ## Do I need DLCs?
 
