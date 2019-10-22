@@ -28,4 +28,4 @@ For porting instructions see:
 
 The code documentary can be found here:
 
-[Function library](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Functions-library)
+[Function library](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Scripts-overview)
