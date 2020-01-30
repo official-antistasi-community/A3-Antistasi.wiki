@@ -30,7 +30,7 @@ Antistasi features a member system to avoid trolling on official or private serv
 
 ## Does membership on the official server grants me any other benefits?
 
-Yes, once you are a member, you get a vote in the Antistasi development and therefor can decide which path Antistasi will take. Also you get access to beta test of newer version and member only events
+Yes, once you are a member, you get a vote in the weekly meetings and therefor can decide which path the Antistasi community will take. Also you get access to beta test of newer version and member only events.
 
 ## I am no member, but I would still like to help the development.
 
