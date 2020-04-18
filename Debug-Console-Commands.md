@@ -1,0 +1,93 @@
+## Basic Commands
+These commands are single liners that do various things, mostly with Antistasi's functions.
+
+### Teleport HQ Assets
+Run as local. Teleports the relevant asset to your position.
+```sqf
+petros setPos (getPos player);
+flagX setPos (getPos player);
+mapX setPos (getPos player);
+vehicleBox setPos (getPos player);
+boxX setPos (getPos player);
+fireX setPos (getPos player);
+```
+
+### Force Commander
+Both run as Local. The first one makes you the commander, the second makes the person you are looking at commander.
+```sqf
+[player] remoteExec ["A3A_fnc_makePlayerBossIfEligible", 2];
+[cursorTarget] remoteExec ["A3A_fnc_makePlayerBossIfEligible", 2];
+```
+
+### Adding Temporary Members
+Both run as local. First one adds yourself, second adds the person you are looking at.
+```sqf
+membersX pushBackUnique (getPlayerUID player); publicVariable "membersX";
+call A3A_fnc_memberAdd;
+```
+
+### Force commander eligibility
+Both run as local. First sets yourself eligible, second sets the person you are looking at.
+```sqf
+player setVariable ["eligible",true,true];
+cursorTarget setVariable ["eligible",true,true];
+```
+
+### Resources and money
+Both run as local. First adds x to your personal money, Second adds HR and Money to the faction. Replace x, HR, Money with the value you want to add. Negative numbers will subtract.
+```sqf
+[x] call A3A_fnc_resourcesPlayer;
+[HR,Money] remoteExec ["A3A_fnc_resourcesFIA",2];
+```
+
+### Prestige / Aggro
+Run as local. Adds the values specified in place of gov and inv to the aggro value. Negative numbers subtract, both must be filled (even if it is a 0).
+```sqf
+[gov, inv] remoteExec ["A3A_fnc_prestige", 2];
+```
+
+### Force update UI
+Run as local. Forces the UI bar to update.
+```sqf
+[] spawn A3A_fnc_statistics;
+```
+
+### Nearest Marker
+Run as local. Prints nearest marker in a hint on screen.
+```sqf
+hint ([markersX, getPos player] call BIS_fnc_nearestPosition);
+```
+
+### Flip Marker
+Run as local. Changes the owner of a marker. Specify the marker to change and what side to give it to.
+```sqf
+[side, markername] remoteExec ["A3A_fnc_markerChange", 2];
+```
+
+### City Support
+Run as local. Change the support values of the closest city to you. Values can be negative, both gov and reb must be set to a number.
+```sqf
+[gov, reb, getPos player] remoteExec ["A3A_fnc_citySupportChange", 2];
+```
+
+## Advanced Commands
+### Spawn loot box
+Run as local. Spawns a loaded, loading enabled, loot box the same way they spawn in outposts.
+```sqf
+_boxX = NATOAmmoBox createVehicle getPos Player;
+[_boxX] spawn A3A_fnc_NATOcrate;
+_boxX call jn_fnc_logistics_addAction;
+```
+
+### Remove weapon from arsenal
+Run as server. Removes the weapon, specified by classname, from the arsenal.
+```sqf
+private _arsenalTab = ""rhs_weap_izh18"" call jn_fnc_arsenal_itemType;
+[_arsenalTab,""rhs_weap_izh18"",-1] call jn_fnc_arsenal_removeItem;
+```
+
+### Group Cleaner
+Run as server. Changes the interval of the group cleaner function.
+```sqf
+debug_cleanGroupDelay = 60;
+```
