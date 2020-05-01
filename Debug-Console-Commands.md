@@ -82,8 +82,8 @@ _boxX call jn_fnc_logistics_addAction;
 ### Remove weapon from arsenal
 Run as server. Removes the weapon, specified by classname, from the arsenal.
 ```sqf
-private _arsenalTab = ""rhs_weap_izh18"" call jn_fnc_arsenal_itemType;
-[_arsenalTab,""rhs_weap_izh18"",-1] call jn_fnc_arsenal_removeItem;
+private _arsenalTab = ""rhs_weap_Izh18"" call jn_fnc_arsenal_itemType;
+[_arsenalTab,""rhs_weap_Izh18"",-1] call jn_fnc_arsenal_removeItem;
 ```
 
 ### Group Cleaner
