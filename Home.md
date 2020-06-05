@@ -26,6 +26,13 @@ For porting instructions see:
 
 ***
 
+For building the mission see:
+
+Build with [Powershell](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Build-With-Powershell)<br/>
+Build with [Antistasi Dev Deploy](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Build-With-ADD)<br/>
+
+***
+
 The code documentary can be found here:
 
 [Function library](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Scripts-overview)
