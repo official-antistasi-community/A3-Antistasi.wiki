@@ -2,9 +2,9 @@
 **A3A_fnc_punishment_FF_addEH**
 
 # Description
-Adds EHs for Punishment FF check.
-This is the default entry point for the Punishment Module.
-Nothing else should be called from Antistasi.
+Adds EHs for Punishment FF check.<br/>
+This is the default entry point for the Punishment Module.<br/>
+Nothing else should be called from Antistasi.<br/>
 
 # Scope
 `<LOCAL>` Execute on player you wish to assign EH to.
