@@ -2,8 +2,8 @@
 **A3A_fnc_punishment_addActionForgive**
 
 # Description
-Adds action to the Admin to forgive the detainee;
-Adds action to the detainee to refresh the Admin's action.
+Adds action to the Admin to forgive the detainee.<br/>
+Adds action to the detainee to refresh the Admin's action.<br/>
 
 # Scope
 `<GLOBAL>` Execute on all players.
