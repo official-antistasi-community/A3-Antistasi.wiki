@@ -13,8 +13,8 @@ Will release on remote sentence release time shorting.<br/>
 `<SCHEDULED>` For suspensions.
 
 # Parameters:
-`<STRING>` The UID of the detainee being sent to Ocean Gulag.
-`<NUMBER>` The time the detainee will be imprisoned.
+`<STRING>` The UID of the detainee being sent to Ocean Gulag.<br/>
+`<NUMBER>` The time the detainee will be imprisoned.<br/>
 
 # Returns:
 `<BOOLEAN>` `true` if it hasn't crashed; `false` if invalid params; `nil` if it has crashed.
