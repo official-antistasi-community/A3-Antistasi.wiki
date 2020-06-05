@@ -1,7 +1,7 @@
 # Folder
 **Punishment**
 
-# Summary of Contents
+# Summary of Module
 * Adds EHs for Punishment FF check.
 * Creates a hash table namespace for punishment data storage.
 * Checks if a grenade or an explosive has been created near Petros.
