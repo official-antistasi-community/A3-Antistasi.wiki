@@ -11,9 +11,9 @@ Checks if grenade or explosive created near Petros. Punishes accordingly.
 `<ANY>`
 
 # Parameters
-`<OBJECT>` Player that created grenade or explosive.
-`<STRING>` Weapon that created projectile.
-`<OBJECT>` Projectile.
+`<OBJECT>` Player that created grenade or explosive.<br/>
+`<STRING>` Weapon that created projectile.<br/>
+`<OBJECT>` Projectile.<br/>
 
 # Returns
 `<BOOLEAN>` `true` if it hasn't crashed; `false` if not near HQ; `nil` if it has crashed.
