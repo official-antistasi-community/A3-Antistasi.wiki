@@ -19,8 +19,9 @@ Nothing else should be called from Antistasi.<br/>
 `<BOOLEAN>` `true` if it hasn't crashed; `false` if tkPunish is disabled; `nil` if it has crashed.
 
 # Examples
-	call A3A_fnc_punishment_FF_addEH; // Recommended to add to "onPlayerRespawn.sqf","initPlayerLocal.sqf"
-	[cursorObject] remoteExec ["A3A_fnc_punishment_FF_addEH",cursorObject,false];
+	call A3A_fnc_punishment_FF_addEH;          // Recommended to add to "onPlayerRespawn.sqf","initPlayerLocal.sqf"
+	[petros] call A3A_fnc_punishment_FF_addEH; // For AI
+	[cursorObject] remoteExec ["A3A_fnc_punishment_FF_addEH",cursorObject,false]; // On cursorTarget (Undefined behaviour)
 <br/>
 
 ***
