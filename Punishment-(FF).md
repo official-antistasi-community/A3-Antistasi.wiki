@@ -19,22 +19,22 @@ Multiplayer with `tkPunish` enabled
 
 # Functions
 **class Punishment** <br/>
-* punishment;
-* punishment_addActionForgive;
-* punishment_checkStatus
-* punishment_dataGet
-* punishment_dataRem
-* punishment_dataSet
-* punishment_dataNamespace
-* punishment_FF
-* punishment_FF_checkNearHQ
-* punishment_FF_addEH
-* punishment_notifyAdmin
-* punishment_oceanGulag
-* punishment_release
-* punishment_removeActionForgive
-* punishment_sentence_client
-* punishment_sentence_server
+* [punishment](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment)
+* [punishment_addActionForgive](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Add-Action-Forgive)
+* [punishment_checkStatus](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Check-Status)
+* [punishment_dataGet](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Data-Get)
+* [punishment_dataRem](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Data-Remove)
+* [punishment_dataSet](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Data-Set)
+* [punishment_dataNamespace](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Data-Namespace)
+* [punishment_FF](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-FF)
+* [punishment_FF_checkNearHQ](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-FF-Check-Near-HQ)
+* [punishment_FF_addEH](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-FF-Add-Event-Handler)
+* [punishment_notifyAdmin](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Notify-Admin)
+* [punishment_oceanGulag](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Ocean-Gulag)
+* [punishment_release](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Release)
+* [punishment_removeActionForgive](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Remove-Action-Forgive)
+* [punishment_sentence_client](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Sentence-Client)
+* [punishment_sentence_server](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Sentence-Server)
 <br/>
 
 ***
