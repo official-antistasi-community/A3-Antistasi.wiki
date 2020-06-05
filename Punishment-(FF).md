@@ -2,6 +2,9 @@
 **Punishment**
 
 # Summary of Module
+Over-engineered FF punishment automation.<br/>
+Easy plug-n-Play addition into projects.<br/>
+
 * Adds EHs for Punishment FF check.
 * Creates a hash table namespace for punishment data storage.
 * Checks if a grenade or an explosive has been created near Petros.
