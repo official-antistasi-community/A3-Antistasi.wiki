@@ -4,6 +4,7 @@
 # Summary of Module
 Over-engineered FF punishment automation.<br/>
 Easy plug-n-Play addition into projects.<br/>
+Throw `call A3A_fnc_punishment_FF_addEH;` into whatever init you like! (See function for details on AI usage)<br/>
 
 * Adds EHs for Punishment FF check.
 * Creates a hash table namespace for punishment data storage.
@@ -15,7 +16,7 @@ Easy plug-n-Play addition into projects.<br/>
 
 # Functions
 **class Punishment** <br/>
-* [punishment](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment)
+* [punishment](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment) _Force punish, no questions._
 * [punishment_addActionForgive](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Add-Action-Forgive)
 * [punishment_checkStatus](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Check-Status)
 * [punishment_dataGet](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Data-Get)
@@ -24,10 +25,10 @@ Easy plug-n-Play addition into projects.<br/>
 * [punishment_dataNamespace](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Data-Namespace)
 * [punishment_FF](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-FF)
 * [punishment_FF_checkNearHQ](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-FF-Check-Near-HQ)
-* [punishment_FF_addEH](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-FF-Add-Event-Handler)
+* [punishment_FF_addEH](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-FF-Add-Event-Handler) _Recommended entry point._
 * [punishment_notifyAdmin](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Notify-Admin)
 * [punishment_oceanGulag](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Ocean-Gulag)
-* [punishment_release](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Release)
+* [punishment_release](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Release) _Forgive & release._
 * [punishment_removeActionForgive](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Remove-Action-Forgive)
 * [punishment_sentence_client](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Sentence-Client)
 * [punishment_sentence_server](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Sentence-Server)
