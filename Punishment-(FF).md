@@ -13,23 +13,6 @@ Easy plug-n-Play addition into projects.<br/>
 * Sends a one-time notification to any admin that someone has being found guilty of FF.
 * Adds an action to the Admin's mobile device to forgive the player.
 
-
-# Scope
-Scans for FF between rebel players and Petros. (Petros is never guilty; Petros rightfully shot you.)
-
-# Environment
-Multiplayer with `tkPunish` enabled
-
-# Popular Console Commands
-### Ping cursorObject with FF Warning
-	[cursorObject, 0, 0] remoteExec ["A3A_fnc_punishment",2];
-### Punish cursorObject, 120 additional seconds
-	[cursorObject,120, 1] remoteExec ["A3A_fnc_punishment",2];
-### Test Self Punish, 10 additional seconds
-	[player,10, 1] remoteExec ["A3A_fnc_punishment",2];
-### Forgive all sins of cursorObject
-	[cursorObject,"forgive"] remoteExec [A3A_fnc_punishment_release,2];
-
 # Functions
 **class Punishment** <br/>
 * [punishment](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment)
@@ -48,6 +31,23 @@ Multiplayer with `tkPunish` enabled
 * [punishment_removeActionForgive](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Remove-Action-Forgive)
 * [punishment_sentence_client](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Sentence-Client)
 * [punishment_sentence_server](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-Sentence-Server)
+
+# Scope
+Scans for FF between rebel players and Petros. (Petros is never guilty; Petros rightfully shot you.)
+
+# Environment
+Multiplayer with `tkPunish` enabled
+
+# Popular Console Commands
+### Ping cursorObject with FF Warning
+	[cursorObject, 0, 0] remoteExec ["A3A_fnc_punishment",2];
+### Punish cursorObject, 120 additional seconds
+	[cursorObject,120, 1] remoteExec ["A3A_fnc_punishment",2];
+### Test Self Punish, 10 additional seconds
+	[player,10, 1] remoteExec ["A3A_fnc_punishment",2];
+### Forgive all sins of cursorObject
+	[cursorObject,"forgive"] remoteExec [A3A_fnc_punishment_release,2];
+
 <br/>
 
 ***
