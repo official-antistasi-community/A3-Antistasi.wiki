@@ -18,9 +18,9 @@ Adds action to the detainee to refresh the Admin's action.
 `<BOOLEAN>` True if hasn't crashed; False is detainee is free; nothing if it has crashed.
 
 # Examples
-`[_detainee] remoteExec ["A3A_fnc_punishment_addActionForgive",0,false];`
+    [_detainee] remoteExec ["A3A_fnc_punishment_addActionForgive",0,false];
 <br/>
-<br/>
+
 ***
 _Author: Caleb Serafin_<br/>
 _Date Updated: 29 May 2020_<br/>
