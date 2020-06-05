@@ -14,16 +14,16 @@
 
 # Parameters 
 1. ### Get keys' values
-`<STRING>` UID of entry.
-`<ARRAY<KEYPAIR>>` List of keys and defaults to fetch values from; KEYPAIR=[Name`<STRING>`,Value`<ANY>`].
+`<STRING>` UID of entry.<br/>
+`<ARRAY<KEYPAIR>>` List of keys and defaults to fetch values from; KEYPAIR=[Name`<STRING>`,Value`<ANY>`].<br/>
 
 2. ### Get key-pairs in UID
-`<STRING>` UID to fetch all key pairs from.
-`<ARRAY>` Empty array.
+`<STRING>` UID to fetch all key pairs from.<br/>
+`<ARRAY>` Empty array.<br/>
 
 3. ### Get all UIDs in the namespace
-`<STRING>` Empty string.
-`<ARRAY>` Empty array.
+`<STRING>` Empty string.<br/>
+`<ARRAY>` Empty array.<br/>
 
 # Returns
 1. ### Get keys' values
