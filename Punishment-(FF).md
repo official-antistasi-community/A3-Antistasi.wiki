@@ -20,6 +20,16 @@ Scans for FF between rebel players and Petros. (Petros is never guilty; Petros r
 # Environment
 Multiplayer with `tkPunish` enabled
 
+# Popular Console Commands
+### Ping cursorObject with FF Warning
+	[cursorObject, 0, 0] remoteExec ["A3A_fnc_punishment",2];
+### Punish cursorObject, 120 additional seconds
+	[cursorObject,120, 1] remoteExec ["A3A_fnc_punishment",2];
+### Test Self Punish, 10 additional seconds
+	[player,10, 1] remoteExec ["A3A_fnc_punishment",2];
+### Forgive all sins of cursorObject
+	[cursorObject,"forgive"] remoteExec [A3A_fnc_punishment_release,2];
+
 # Functions
 **class Punishment** <br/>
 * [punishment](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment)
