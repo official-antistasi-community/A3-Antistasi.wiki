@@ -20,6 +20,7 @@ Controls the client side UI for punishment sentences.
 # Examples
 	[_detainee,_timeLeft] remoteExec ["A3A_fnc_punishment_sentence_client",_detainee,false];
 <br/>
+
 ***
 _Author: Caleb Serafin_<br/>
 _Date Updated: 29 May 2020_<br/>
