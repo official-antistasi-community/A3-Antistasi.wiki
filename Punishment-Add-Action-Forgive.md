@@ -15,7 +15,7 @@ Adds action to the detainee to refresh the Admin's action.
 `<OBJECT>` The detainee that the actions pertains to.
 
 # Returns
-`<BOOLEAN>` `true` if it hasn't crashed; `false` is invalid params; `nil` if it has crashed.
+`<BOOLEAN>` `true` if it hasn't crashed; `false` if the detainee is free; `nil` if it has crashed.
 
 # Examples
     [_detainee] remoteExec ["A3A_fnc_punishment_addActionForgive",0,false];
