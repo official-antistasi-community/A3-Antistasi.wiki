@@ -1,7 +1,7 @@
 * [Home](https://github.com/official-antistasi-community/A3-Antistasi/wiki)
 * [General information](https://github.com/official-antistasi-community/A3-Antistasi/wiki/General-information)
 * Localization
-* Scripts
+* [Scripts](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Scripts-overview)
   * FSMs
   * functions
   * JeroenArsenal
