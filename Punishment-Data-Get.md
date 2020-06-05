@@ -3,8 +3,8 @@
 
 # Description
 1. Gets values of specified keys in a UID entry.
-2. Or Gets all key pairs in a UID entry.
-3. Or Gets all UID entries from _punishment_dataNamespace.
+2. Gets all key pairs in a UID entry.
+3. Gets all UID entries from _punishment_dataNamespace.
 
 # Scope
 `<ANY>`
