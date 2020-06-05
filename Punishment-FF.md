@@ -15,16 +15,16 @@ Refer to A3A_fnc_punishment.sqf for actual punishment logic.<br/>
 
 # Parameters
 1. ### Simple Friendly Fire Check
-`<OBJECT>` Player that is being verified for FF.
-`<NUMBER>` The amount of time to add to the players total sentence time.
-`<NUMBER>` Raise the player's total offence level by this percentage. (100% total = Ocean Gulag).
-`<OBJECT>` `[OPTIONAL]` The victim of the player's FF.
+`<OBJECT>` Player that is being verified for FF.<br/>
+`<NUMBER>` The amount of time to add to the players total sentence time.<br/>
+`<NUMBER>` Raise the player's total offence level by this percentage. (100% total = Ocean Gulag).<br/>
+`<OBJECT>` `[OPTIONAL]` The victim of the player's FF.<br/>
 
 2. ### Friendly Fire Check With Collisions
-`<ARRAY<OBJECT,OBJECT>>` Suspected instigator and source/killer returned from EH. The unit that caused the damage is collisions is the source/killer.
-`<NUMBER>` The amount of time to add to the players total sentence time.
-`<NUMBER>` Raise the player's total offence level by this percentage. (100% total = Ocean Gulag).
-`<OBJECT>` `[OPTIONAL]` The victim of the player's FF.
+`<ARRAY<OBJECT,OBJECT>>` Suspected instigator and source/killer returned from EH. The unit that caused the damage is collisions is the source/killer.<br/>
+`<NUMBER>` The amount of time to add to the players total sentence time.<br/>
+`<NUMBER>` Raise the player's total offence level by this percentage. (100% total = Ocean Gulag).<br/>
+`<OBJECT>` `[OPTIONAL]` The victim of the player's FF.<br/>
 
 # Returns
 `<STRING>` Either an exemption type or `"PROSECUTED"`.
