@@ -27,7 +27,7 @@ The fies are using the following structure. You can click any of the item to nav
   * Missions
   * OrgPlayers
   * Pathfinding
-  * Punishment
+  * [Punishment](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-(FF))
   * REINF
   * Reinforcements
   * Revive
