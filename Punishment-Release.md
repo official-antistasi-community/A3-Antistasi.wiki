@@ -12,8 +12,8 @@ Forgives all punishment stats.
 `<ANY>`
 
 # Parameters
-`<OBJECT>` The detainee.
-`<STRING>` Who is calling the function. All external calls should only use `"forgive"`.
+`<OBJECT>` The detainee.<br/>
+`<STRING>` Who is calling the function. All external calls should only use `"forgive"`.<br/>
 
 # Returns
 `<BOOLEAN>` `true` if it hasn't crashed; `false` if invalid params; `nil` if it has crashed.
