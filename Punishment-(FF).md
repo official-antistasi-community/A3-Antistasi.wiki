@@ -16,38 +16,36 @@ Throw `call A3A_fnc_punishment_FF_addEH;` into whatever init you like! (See func
 
 # Functions
 **class Punishment** <br/>
-* punishment _Force punish, no questions._
-* punishment_addActionForgive
-* punishment_checkStatus
-* punishment_dataGet
-* punishment_dataRem
-* punishment_dataSet
-* punishment_dataNamespace
-* punishment_FF
-* punishment_FF_checkNearHQ
-* punishment_FF_addEH _Recommended entry point._
-* punishment_notifyAdmin
-* punishment_oceanGulag
-* punishment_release _Forgive & release._
-* punishment_removeActionForgive
-* punishment_sentence_client
-* punishment_sentence_server
+* punishment &ensp;&ensp;**_Force punish, no questions._**
+* punishment_addActionForgive &ensp;&ensp;**_Detainee and Admin._**
+* punishment_checkStatus &ensp;&ensp;**_Inprison upon joining._**
+* punishment_dataGet &ensp;&ensp;**_Hashmap._**
+* punishment_dataRem &ensp;&ensp;**_Hashmap._**
+* punishment_dataSet &ensp;&ensp;**_Hashmap._**
+* punishment_dataNamespace &ensp;&ensp;**_Hashmap._**
+* punishment_FF &ensp;&ensp;**_Checks: sides; victim; collision; admin; CAS;_**
+* punishment_FF_checkNearHQ &ensp;&ensp;**_Throw nades or place explosive._**
+* punishment_FF_addEH &ensp;&ensp;**_Recommended entry point. Adds hooks._**
+* punishment_notifyAdmin &ensp;&ensp;**_Hint box._**
+* punishment_oceanGulag &ensp;&ensp;**_Throws detainee on surfboard._**
+* punishment_release &ensp;&ensp;**_Forgive & release._**
+* punishment_removeActionForgive &ensp;&ensp;**_Anti-addAction._**
+* punishment_sentence_client &ensp;&ensp;**_Timer box._**
+* punishment_sentence_server &ensp;&ensp;**_Controls OceanGulag and Timer box._**
 
-# Scope
-Scans for FF between rebel players and Petros. (Petros is never guilty; Petros rightfully shot you.)
-
-# Environment
-Multiplayer with `tkPunish` enabled
+# Scope & Environment
+Scans for FF between rebel players and Petros. (Petros is never guilty; Petros rightfully shot you.)<br/>
+Multiplayer with `tkPunish` enabled.<br/>
 
 # Popular Console Commands
-### Ping cursorObject with FF Warning
-	[cursorObject, 0, 0] remoteExec ["A3A_fnc_punishment",2];
-### Punish cursorObject, 120 additional seconds
-	[cursorObject,120, 1] remoteExec ["A3A_fnc_punishment",2];
-### Test Self Punish, 10 additional seconds
-	[player,10, 1] remoteExec ["A3A_fnc_punishment",2];
-### Forgive all sins of cursorObject
-	[cursorObject,"forgive"] remoteExec [A3A_fnc_punishment_release,2];
+Ping cursorObject with FF Warning<br/>
+	`[cursorObject, 0, 0] remoteExec ["A3A_fnc_punishment",2];`<br/>
+Punish cursorObject, 120 additional seconds<br/>
+	`[cursorObject,120, 1] remoteExec ["A3A_fnc_punishment",2];`<br/>
+Test Self Punish, 10 additional seconds<br/>
+	`[player,10, 1] remoteExec ["A3A_fnc_punishment",2];`<br/>
+Forgive all sins of cursorObject<br/>
+	`[cursorObject,"forgive"] remoteExec [A3A_fnc_punishment_release,2];`<br/>
 
 <br/>
 
