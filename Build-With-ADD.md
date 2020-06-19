@@ -5,6 +5,7 @@ Just place in the same folder as A3-Antistasi, and with one click, all the templ
 Find a plug-in for your favourite text editor to run it on save.
 
 ## Technical Specifications 
+* Run ADD with `/h` argument to see help list.
 * Should be physically placed in `YourGitRepository/Tools`.
 * Shortcuts, Batches etc. won't change its current directory.
 * A valid map template has a "." in its directory name. The map templates should be in `YourGitRepository/Map-Templates`.
