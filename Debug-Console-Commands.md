@@ -91,3 +91,15 @@ Run as server. Changes the interval of the group cleaner function.
 ```sqf
 debug_cleanGroupDelay = 60;
 ```
+
+### JNL Position Grabber
+Run as client. Finds the location on the model you are looking at, we use it for JNL hardpoint positions.
+```sqf
+_ins = lineIntersectsSurfaces [ 
+  AGLToASL positionCameraToWorld [0,0,0], 
+  AGLToASL positionCameraToWorld [0,0,1000], 
+  player,objNull,true,1,"VIEW","NONE" 
+ ]; modelAttachPos = cursorObject worldToModel (ASLtoAGL ((_ins select 0) select 0)); glueModel = cursorObject; modelAttachPos;
+ 
+[gettext (configfile >> "CfgVehicles" >> (typeOf glueModel)  >> "model"), [[0, modelAttachPos, []]]];
+```
