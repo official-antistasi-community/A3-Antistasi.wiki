@@ -1,6 +1,6 @@
 **Please find the Antistasi Dev Deploy Configurator binaries at https://github.com/CalebSerafin/Arma-3-Dev-Deploy/releases/tag/v4.**
 ***
-# [See Wiki for details](https://github.com/CalebSerafin/Arma-3-Dev-Deploy/wiki)
+# See [ADD's Wiki](https://github.com/CalebSerafin/Arma-3-Dev-Deploy/wiki) for details
 
 # Antistasi Dev Deploy
 Dynamically deploys any map template into mpmissions for testing, or packing into a PBO.
