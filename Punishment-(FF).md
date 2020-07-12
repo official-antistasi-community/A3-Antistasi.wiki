@@ -19,10 +19,10 @@ Throw `call A3A_fnc_punishment_FF_addEH;` into whatever init you like! (See func
 * punishment &ensp;&ensp;**_Force punish, no questions._**
 * punishment_addActionForgive &ensp;&ensp;**_Detainee and Admin._**
 * punishment_checkStatus &ensp;&ensp;**_Inprison upon joining._**
-* punishment_dataGet &ensp;&ensp;**_Hashmap._**
-* punishment_dataRem &ensp;&ensp;**_Hashmap._**
-* punishment_dataSet &ensp;&ensp;**_Hashmap._**
-* punishment_dataNamespace &ensp;&ensp;**_Hashmap._**
+* punishment_dataGet &ensp;&ensp;**_Map KeyPair._**
+* punishment_dataRem &ensp;&ensp;**_Map KeyPair._**
+* punishment_dataSet &ensp;&ensp;**_Map KeyPair._**
+* punishment_dataNamespace &ensp;&ensp;**_Map KeyPair._**
 * punishment_FF &ensp;&ensp;**_Checks: sides; victim; collision; admin; CAS;_**
 * punishment_FF_checkNearHQ &ensp;&ensp;**_Throw nades or place explosive._**
 * punishment_FF_addEH &ensp;&ensp;**_Recommended entry point. Adds hooks._**
@@ -32,6 +32,7 @@ Throw `call A3A_fnc_punishment_FF_addEH;` into whatever init you like! (See func
 * punishment_removeActionForgive &ensp;&ensp;**_Anti-addAction._**
 * punishment_sentence_client &ensp;&ensp;**_Timer box._**
 * punishment_sentence_server &ensp;&ensp;**_Controls OceanGulag and Timer box._**
+* punishment_notPlayer &ensp;&ensp;**_Checks if passed variable is an object and a player._**
 
 # Scope & Environment
 Scans for FF between rebel players and Petros. (Petros is never guilty; Petros rightfully shot you.)<br/>
