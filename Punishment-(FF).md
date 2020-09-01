@@ -40,16 +40,17 @@ Multiplayer with `tkPunish` enabled.<br/>
 
 # Popular Console Commands
 Ping cursorObject with FF Warning<br/>
-	`[cursorObject, 0, 0] remoteExec ["A3A_fnc_punishment",2];`<br/>
+	`[cursorObject, 0, 0, objNull, "Test"] remoteExec ["A3A_fnc_punishment",2];`<br/>
 Punish cursorObject, 120 additional seconds<br/>
 	`[cursorObject,120, 1] remoteExec ["A3A_fnc_punishment",2];`<br/>
 Test Self Punish, 10 additional seconds<br/>
 	`[player,10, 1] remoteExec ["A3A_fnc_punishment",2];`<br/>
-Forgive all sins of cursorObject<br/>
-	`[cursorObject,"forgive"] remoteExec [A3A_fnc_punishment_release,2];`<br/>
+Forgive all sins of cursorObject & self<br/>
+	`[getPlayerUID cursorObject,"forgive"] remoteExec [A3A_fnc_punishment_release,2];`<br/>
+	`[getPlayerUID player,"forgive"] remoteExec [A3A_fnc_punishment_release,2];`<br/>
 <br/>
 
 ***
 _Author: Caleb Serafin_ <br/>
-_Date Updated: 05 June 2020_ <br/>
+_Date Updated: 01 September 2020_ <br/>
 _License: MIT License, Copyright (c) 2019 Barbolani & The Official AntiStasi Community_
