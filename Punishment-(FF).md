@@ -27,12 +27,12 @@ Throw `call A3A_fnc_punishment_FF_addEH;` into whatever init you like! (See func
 * punishment_FF_checkNearHQ &ensp;&ensp;**_Throw nades or place explosive._**
 * punishment_FF_addEH &ensp;&ensp;**_Recommended entry point. Adds hooks._**
 * punishment_notifyAdmin &ensp;&ensp;**_Hint box._**
+* punishment_notPlayer &ensp;&ensp;**_Checks if passed variable is an object and a player._**
 * punishment_oceanGulag &ensp;&ensp;**_Throws detainee on surfboard._**
 * punishment_release &ensp;&ensp;**_Forgive & release._**
 * punishment_removeActionForgive &ensp;&ensp;**_Anti-addAction._**
 * punishment_sentence_client &ensp;&ensp;**_Timer box._**
 * punishment_sentence_server &ensp;&ensp;**_Controls OceanGulag and Timer box._**
-* punishment_notPlayer &ensp;&ensp;**_Checks if passed variable is an object and a player._**
 
 # Scope & Environment
 Scans for FF between rebel players and Petros. (Petros is never guilty; Petros rightfully shot you.)<br/>
