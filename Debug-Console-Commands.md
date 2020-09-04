@@ -60,8 +60,21 @@ hint ([markersX, getPos player] call BIS_fnc_nearestPosition);
 
 ### Flip Marker
 Run as local. Changes the owner of a marker. Specify the marker to change and what side to give it to.
+
+Markername is case-sensitive and needs to be given as a string "outpost_1".
+
+Sides are: **Teamplayer**, **Invaders**, **Occupants**
 ```sqf
 [side, markername] remoteExec ["A3A_fnc_markerChange", 2];
+```
+
+### Display Markername
+Run as Local. Changes all markernames to their variable names.
+```sqf
+{
+   _mrk = format ["Dum%1", _x];
+   _mrk setMarkerTextLocal _x;
+} forEach (outposts + seaports + airportsX + resourcesX + factories);
 ```
 
 ### City Support
@@ -75,7 +88,7 @@ Run as local. Change the support values of the closest city to you. Values can b
 Run as local. Spawns a loaded, loading enabled, loot box the same way they spawn in outposts.
 ```sqf
 _boxX = NATOAmmoBox createVehicle getPos Player;
-[_boxX] spawn A3A_fnc_NATOcrate;
+[_boxX] spawn A3A_fnc_fillLootCrate;
 _boxX call jn_fnc_logistics_addAction;
 ```
 
@@ -84,6 +97,14 @@ Run as server. Removes the weapon, specified by classname, from the arsenal.
 ```sqf
 private _arsenalTab = "rhs_weap_Izh18" call jn_fnc_arsenal_itemType;
 [_arsenalTab,"rhs_weap_Izh18",-1] call jn_fnc_arsenal_removeItem;
+```
+
+### Add initialRebelEquipment
+Run as server. Adds all initialRebelEquipment again, for cases as mission started without ace, to add missing items.
+
+**Not recommended to be used after switching between modsets.**
+```sqf
+{ [_x] call A3A_fnc_unlockEquipment } forEach initialRebelEquipment
 ```
 
 ### Group Cleaner
