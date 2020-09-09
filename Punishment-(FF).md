@@ -1,6 +1,3 @@
-# Folder
-**Punishment**
-
 # Popular Console Commands
 Ping cursorObject with FF Warning<br/>
 	`[cursorObject, 0, 0, objNull, "This is just a Test. Please remain calm."] remoteExec ["A3A_fnc_punishment",2];`<br/>
@@ -12,6 +9,9 @@ Forgive all sins of cursorObject & self<br/>
 	`[getPlayerUID cursorObject,"forgive"] remoteExec ["A3A_fnc_punishment_release",2];`<br/>
 	`[getPlayerUID player,"forgive"] remoteExec ["A3A_fnc_punishment_release",2];`<br/>
 <br/>
+
+# Folder
+**Punishment**
 
 # Summary of Module
 Over-engineered FF punishment automation.<br/>
