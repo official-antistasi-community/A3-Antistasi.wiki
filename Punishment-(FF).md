@@ -1,6 +1,18 @@
 # Folder
 **Punishment**
 
+# Popular Console Commands
+Ping cursorObject with FF Warning<br/>
+	`[cursorObject, 0, 0, objNull, "This is just a Test. Please remain calm."] remoteExec ["A3A_fnc_punishment",2];`<br/>
+Punish cursorObject, 120 additional seconds<br/>
+	`[cursorObject,120, 1] remoteExec ["A3A_fnc_punishment",2];`<br/>
+Test Self Punish, 10 additional seconds<br/>
+	`[player,10, 1] remoteExec ["A3A_fnc_punishment",2];`<br/>
+Forgive all sins of cursorObject & self<br/>
+	`[getPlayerUID cursorObject,"forgive"] remoteExec ["A3A_fnc_punishment_release",2];`<br/>
+	`[getPlayerUID player,"forgive"] remoteExec ["A3A_fnc_punishment_release",2];`<br/>
+<br/>
+
 # Summary of Module
 Over-engineered FF punishment automation.<br/>
 Easy plug-n-Play addition into projects.<br/>
@@ -37,18 +49,6 @@ Throw `call A3A_fnc_punishment_FF_addEH;` into whatever init you like! (See func
 # Scope & Environment
 Scans for FF between rebel players and Petros. (Petros is never guilty; Petros rightfully shot you.)<br/>
 Multiplayer with `tkPunish` enabled.<br/>
-
-# Popular Console Commands
-Ping cursorObject with FF Warning<br/>
-	`[cursorObject, 0, 0, objNull, "Test"] remoteExec ["A3A_fnc_punishment",2];`<br/>
-Punish cursorObject, 120 additional seconds<br/>
-	`[cursorObject,120, 1] remoteExec ["A3A_fnc_punishment",2];`<br/>
-Test Self Punish, 10 additional seconds<br/>
-	`[player,10, 1] remoteExec ["A3A_fnc_punishment",2];`<br/>
-Forgive all sins of cursorObject & self<br/>
-	`[getPlayerUID cursorObject,"forgive"] remoteExec ["A3A_fnc_punishment_release",2];`<br/>
-	`[getPlayerUID player,"forgive"] remoteExec ["A3A_fnc_punishment_release",2];`<br/>
-<br/>
 
 ***
 _Author: Caleb Serafin_ <br/>
