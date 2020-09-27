@@ -125,3 +125,37 @@ _ins = lineIntersectsSurfaces [
  
 [gettext (configfile >> "CfgVehicles" >> (typeOf glueModel)  >> "model"), [[0, modelAttachPos, []]]];
 ```
+
+### Other Useful Commands
+
+### Repair Buildings
+repairs the building that you are looking at.
+```sqf
+[cursorObject] remoteExec ["A3A_fnc_repairRuinedBuilding", 2]
+```
+
+### Vanilla Revive
+Run as local, will revive you and remove any damage.
+```sqf
+player setDamage 0;
+player setVariable ["incapacitated",false,true];
+```
+### Vanilla Stamina reset
+run as local, will reset your Stamina
+```sqf
+[player, 0] remoteExec ["setFatigue", _0];
+```
+
+### Ace Revive
+run as local, will fully heal you and revive if you were downed.
+```sqf
+
+[player, player] call ace_medical_treatment_fnc_fullHeal
+```
+
+### Regain Undercover (Player)
+run as local allows you to go Undercover if you were reported. Will not allow your Vehicle to go Undercover again.
+```sqf
+player setVariable ["compromised", 0, true];
+```
+
