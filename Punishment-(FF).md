@@ -27,18 +27,20 @@ Throw `call A3A_fnc_punishment_FF_addEH;` into whatever init you like! (See func
 
 # Functions
 **class Punishment** <br/>
-* outOfBounds &ensp;&ensp;**_Kills player if they leaves the playable area._**
-* punishment &ensp;&ensp;**_Force punish, no questions._**
-* punishment_addActionForgive &ensp;&ensp;**_Detainee and Admin._**
-* punishment_checkStatus &ensp;&ensp;**_Inprison upon joining._**
-* punishment_FF &ensp;&ensp;**_Checks: sides; victim; collision; admin; CAS;_**
-* punishment_FF_checkNearHQ &ensp;&ensp;**_Throw nades or place explosive._**
-* punishment_FF_addEH &ensp;&ensp;**_Recommended entry point. Adds hooks._**
-* punishment_oceanGulag &ensp;&ensp;**_Throws detainee on surfboard._**
-* punishment_release &ensp;&ensp;**_Forgive & release._**
-* punishment_removeActionForgive &ensp;&ensp;**_Anti-addAction._**
-* punishment_sentence_client &ensp;&ensp;**_Timer box._**
-* punishment_sentence_server &ensp;&ensp;**_Controls OceanGulag and Timer box._**
+| Name | Description |
+|-|-|
+| outOfBounds | **_Kills player if they leaves the playable area._** |
+| punishment | **_Force punish, no questions._** |
+| punishment_addActionForgive | **_Detainee and Admin._** |
+| punishment_checkStatus | **_Inprison upon joining._** |
+| punishment_FF | **_Checks: sides; victim; collision; admin; CAS;_** |
+| punishment_FF_checkNearHQ | **_Throw nades or place explosive._** |
+| punishment_FF_addEH | **_Recommended entry point. Adds hooks._** |
+| punishment_oceanGulag | **_Throws detainee on surfboard._** |
+| punishment_release | **_Forgive & release._** |
+| punishment_removeActionForgive | **_Anti-addAction._** |
+| punishment_sentence_client | **_Timer box._** |
+| punishment_sentence_server | **_Controls OceanGulag and Timer box._** |
 
 # Scope & Environment
 Scans for FF between rebel players and Petros. (Petros is never guilty; Petros rightfully shot you.)<br/>
