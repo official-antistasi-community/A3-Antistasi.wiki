@@ -17,6 +17,7 @@ Parent : [functions](https://github.com/official-antistasi-community/A3-Antistas
 
 # NestedObject
 ### Summary
+* Is a Linked Dictionary
 * Feels like using setVariable & getVariable;
 * Ability to create nested data object trees.
 * Nested Data object trees are speedier to access and update than using arrays.
