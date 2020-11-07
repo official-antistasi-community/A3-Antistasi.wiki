@@ -10,9 +10,6 @@ Forgive all sins of cursorObject & self<br/>
 	`[getPlayerUID player,"forgive"] remoteExec ["A3A_fnc_punishment_release",2];`<br/>
 <br/>
 
-# Folder
-**Punishment**
-
 # Summary of Module
 Easy plug-n-Play addition into projects.<br/>
 Throw `call A3A_fnc_punishment_FF_addEH;` into whatever init you like! (See function for details on AI usage)<br/>
