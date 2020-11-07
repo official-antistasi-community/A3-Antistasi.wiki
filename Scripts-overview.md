@@ -9,33 +9,11 @@ The library will be structured like the original code is. So if you have any fil
 in the code, you can easily find it by navigating the folder structure.
 
 ***
-# Files
-The fies are using the following structure. You can click any of the item to navigate to them.
+# Folders
+These folders are using the following structure. You can click any of the items to navigate to them.
 
 * [FSMs](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_fsm)
-* functions
-  * AI
-  * Ammunition
-  * Base
-  * Convoy
-  * CREATE
-  * Debugging
-  * Dialogs
-  * Garage
-  * Garrision
-  * init
-  * Missions
-  * OrgPlayers
-  * Pathfinding
-  * [Punishment](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-(FF))
-  * REINF
-  * Reinforcements
-  * Revive
-  * Runways
-  * Save
-  * Templates
-  * Undercover
-  * Utility
+* [functions](https://github.com/official-antistasi-community/A3-Antistasi/wiki/functions)
 * JeroenArsenal
 * NavGrids
 * NavGridTools
