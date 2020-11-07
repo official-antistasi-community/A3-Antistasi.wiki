@@ -3,7 +3,7 @@
 * [Localization](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Languages-and-Localisation)
 * [Scripts](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Scripts-overview)
   * [FSMs](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_fsm)
-  * functions
+  * [functions](https://github.com/official-antistasi-community/A3-Antistasi/wiki/functions)
     * [Collections](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Collections)
     * [Punishment](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-(FF))
   * JeroenArsenal
