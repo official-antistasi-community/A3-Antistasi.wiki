@@ -1,3 +1,10 @@
+# Punishment
+
+Full path : A3-Antistasi/functions/Punishment <br/>
+Parent : [functions](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Scripts-overview)
+
+***
+
 # Popular Console Commands
 Ping cursorObject with FF Warning<br/>
 	`[cursorObject, 0, 0, objNull, "This is just a Test. Please remain calm."] remoteExec ["A3A_fnc_punishment",2];`<br/>
@@ -10,9 +17,10 @@ Forgive all sins of cursorObject & self<br/>
 	`[getPlayerUID player,"forgive"] remoteExec ["A3A_fnc_punishment_release",2];`<br/>
 <br/>
 
-# Summary of Module
-Easy plug-n-Play addition into projects.<br/>
-Throw `call A3A_fnc_punishment_FF_addEH;` into whatever init you like! (See function for details on AI usage)<br/>
+# Summary
+Scans for FF between rebel players and Petros. (Petros is never guilty; Petros rightfully shot you.)<br/>
+Designed for Multiplayer use with parameter `tkPunish` enabled.<br/>
+Throw `call A3A_fnc_punishment_FF_addEH;` into whatever object init you like! (See function for details on AI usage)<br/>
 
 * Adds EHs for Punishment FF check.
 * Creates a hash table namespace for punishment data storage.
@@ -38,10 +46,6 @@ Throw `call A3A_fnc_punishment_FF_addEH;` into whatever init you like! (See func
 | punishment_removeActionForgive | **_Anti-addAction._** |
 | punishment_sentence_client | **_Timer box._** |
 | punishment_sentence_server | **_Controls OceanGulag and Timer box._** |
-
-# Scope & Environment
-Scans for FF between rebel players and Petros. (Petros is never guilty; Petros rightfully shot you.)<br/>
-Multiplayer with `tkPunish` enabled.<br/>
 
 ***
 _Author: Caleb Serafin_ <br/>
