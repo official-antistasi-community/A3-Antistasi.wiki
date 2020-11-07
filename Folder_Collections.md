@@ -1,7 +1,7 @@
 # Collections
 
 Full path : A3-Antistasi/functions/Collections <br/>
-Parent : [functions](https://github.com/official-antistasi-community/A3-Antistasi/wiki/functions)
+Parent : [functions](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_functions)
 
 ***
 
