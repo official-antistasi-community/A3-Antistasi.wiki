@@ -1,7 +1,7 @@
 # Punishment
 
 Full path : A3-Antistasi/functions/Punishment <br/>
-Parent : [functions](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Scripts-overview)
+Parent : [functions](https://github.com/official-antistasi-community/A3-Antistasi/wiki/functions)
 
 ***
 
@@ -23,12 +23,11 @@ Designed for Multiplayer use with parameter `tkPunish` enabled.<br/>
 Throw `call A3A_fnc_punishment_FF_addEH;` into whatever object init you like! (See function for details on AI usage)<br/>
 
 * Adds EHs for Punishment FF check.
-* Creates a hash table namespace for punishment data storage.
 * Checks if a grenade or an explosive has been created near Petros.
 * Confirms if the damage or shot reported is a FF event.
 * Places the guilty player onto a surfboard randomly within 100m from the corner.
 * Sends a one-time notification to any admin that someone has being found guilty of FF.
-* Adds an action to the Admin's mobile device to forgive the player.
+* Adds an action to the Admin's action menu to forgive the player.
 
 # Functions
 **class Punishment** <br/>
