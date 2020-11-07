@@ -4,9 +4,6 @@
 * [A3-Antistasi](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_A3-Antistasi)
   * [FSMs](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_fsm)
   * [functions](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_functions)
-    * [Collections](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_Collections)
-    * [Punishment](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_Punishment)
-    * [UI](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_UI)
   * JeroenArsenal
   * NavGrids
   * NavGridTools
