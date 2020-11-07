@@ -1,7 +1,7 @@
 # UI
 
-Full path : A3-Antistasi/functions/UI <br/>
-Parent : [functions](https://github.com/official-antistasi-community/A3-Antistasi/wiki/functions)
+Full path : A3-Antistasi/functions/Folder_UI <br/>
+Parent : [functions](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_functions)
 
 ***
 
