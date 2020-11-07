@@ -48,6 +48,6 @@ Throw `call A3A_fnc_punishment_FF_addEH;` into whatever object init you like! (S
 | punishment_sentence_server | **_Controls OceanGulag and Timer box._** |
 
 ***
-_Author: Caleb Serafin_ <br/>
+_Author: Caleb Serafin, Håkon Rydland_ <br/>
 _Date Updated: 07 November 2020_ <br/>
 _License: MIT License, Copyright (c) 2019 Barbolani & The Official AntiStasi Community_
