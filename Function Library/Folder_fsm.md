@@ -1,7 +1,7 @@
 # FSMs
 
-Full path : root\FSMs
-Parent : [Scripts](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Scripts-overview)
+Full path : A3-Antistasi/FSMs<br/>
+Parent : [A3-Antistasi](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_A3-Antistasi)
 
 ***
 ## What does this folder contains?
