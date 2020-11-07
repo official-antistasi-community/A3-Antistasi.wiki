@@ -30,7 +30,7 @@ Parent : [Scripts](https://github.com/official-antistasi-community/A3-Antistasi/
 * SalvageRope
 * Save
 * Templates
-* UI
+* [UI](https://github.com/official-antistasi-community/A3-Antistasi/wiki/UI)
 * Undercover
 * Utility
 
