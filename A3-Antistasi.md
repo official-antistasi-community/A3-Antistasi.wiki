@@ -13,7 +13,7 @@ in the code, you can easily find it by navigating the folder structure.
 These folders are using the following structure. You can click any of the items to navigate to them.
 
 * [FSMs](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_fsm)
-* [functions](https://github.com/official-antistasi-community/A3-Antistasi/wiki/functions)
+* [functions](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_functions)
 * JeroenArsenal
 * NavGrids
 * NavGridTools
