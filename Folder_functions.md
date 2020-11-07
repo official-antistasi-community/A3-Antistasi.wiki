@@ -9,7 +9,7 @@ Parent : [A3-Antistasi](https://github.com/official-antistasi-community/A3-Antis
 * AI
 * Ammunition
 * Base
-* [Collections](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Collections)
+* [Collections](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_Collections)
 * Convoy
 * CREATE
 * Debugging
@@ -21,7 +21,7 @@ Parent : [A3-Antistasi](https://github.com/official-antistasi-community/A3-Antis
 * ModsAndDLC
 * OrgPlayers
 * Pathfinding
-* [Punishment](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-(FF))
+* [Punishment](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_Punishment)
 * pvp
 * REINF
 * Reinforcements
@@ -30,7 +30,7 @@ Parent : [A3-Antistasi](https://github.com/official-antistasi-community/A3-Antis
 * SalvageRope
 * Save
 * Templates
-* [UI](https://github.com/official-antistasi-community/A3-Antistasi/wiki/UI)
+* [UI](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_UI)
 * Undercover
 * Utility
 
