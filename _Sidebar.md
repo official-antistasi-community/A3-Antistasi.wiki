@@ -6,6 +6,7 @@
   * [functions](https://github.com/official-antistasi-community/A3-Antistasi/wiki/functions)
     * [Collections](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Collections)
     * [Punishment](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Punishment-(FF))
+    * [UI](https://github.com/official-antistasi-community/A3-Antistasi/wiki/UI)
   * JeroenArsenal
   * NavGrids
   * NavGridTools
