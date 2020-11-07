@@ -1,7 +1,7 @@
 * [Home](https://github.com/official-antistasi-community/A3-Antistasi/wiki)
 * [General information](https://github.com/official-antistasi-community/A3-Antistasi/wiki/General-information)
 * [Localization](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Languages-and-Localisation)
-* [A3-Antistasi](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_A3-Antistasi
+* [A3-Antistasi](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_A3-Antistasi)
   * [FSMs](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_fsm)
   * [functions](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_functions)
     * [Collections](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_Collections)
