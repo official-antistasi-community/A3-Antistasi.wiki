@@ -1,7 +1,7 @@
 # functions
 
 Full path : A3-Antistasi/functions<br/>
-Parent : [A3-Antistasi](https://github.com/official-antistasi-community/A3-Antistasi/wiki/A3-Antistasi)
+Parent : [A3-Antistasi](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_A3-Antistasi)
 
 ***
 
