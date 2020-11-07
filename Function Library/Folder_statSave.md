@@ -1,7 +1,7 @@
 # statSave
 
-Full path : root\statSave
-Parent : [Scripts](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Scripts-overview)
+Full path : A3-Antistasi/statSave
+Parent : [A3-Antistasi](https://github.com/official-antistasi-community/A3-Antistasi/wiki/A3-Antistasi)
 
 ***
 ## What does this folder contains?
