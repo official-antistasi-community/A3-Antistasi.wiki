@@ -1,7 +1,7 @@
 # Scripts
 
-Full path : root\Scripts
-Parent : [Scripts](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Scripts-overview)
+Full path : A3-Antistasi/Scripts<br/>
+Parent : [A3-Antistasi](https://github.com/official-antistasi-community/A3-Antistasi/wiki/A3-Antistasi)
 
 ***
 ## What does this folder contains?
