@@ -35,4 +35,4 @@ Build with [Antistasi Dev Deploy](https://github.com/official-antistasi-communit
 
 The code documentary can be found here:
 
-[Function library](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Scripts-overview)
+[A3-Antistasi Function library](https://github.com/official-antistasi-community/A3-Antistasi/wiki/A3-Antistasi)
