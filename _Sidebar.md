@@ -1,5 +1,5 @@
 * [Home](https://github.com/official-antistasi-community/A3-Antistasi/wiki)
 * [General information](https://github.com/official-antistasi-community/A3-Antistasi/wiki/General-information)
 * [Localization](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Languages-and-Localisation)
-* [Standardized Header](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Standardized-Header)
+* [Standardised Header](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Standardised-Header)
 * [A3-Antistasi Function Library](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_A3-Antistasi)
