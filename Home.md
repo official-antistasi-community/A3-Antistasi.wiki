@@ -33,9 +33,9 @@ Build with [Antistasi Dev Deploy](https://github.com/official-antistasi-communit
 
 ***
 
-For contributing new file or updating old ones, please follow the Standardized Header format.
+For contributing new file or updating old ones, please follow the Standardised Header format.
 
-[Standardized Header](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Standardized-Header)
+[Standardized Header](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Standardised-Header)
 
 ***
 
