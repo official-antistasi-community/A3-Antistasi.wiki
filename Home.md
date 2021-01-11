@@ -33,6 +33,12 @@ Build with [Antistasi Dev Deploy](https://github.com/official-antistasi-communit
 
 ***
 
+For contributing new file or updating old ones, please follow the Standardized Header format.
+
+[Standardized Header](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Standardized-Header)
+
+***
+
 The code documentary can be found here:
 
 [A3-Antistasi Function library](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_A3-Antistasi)
