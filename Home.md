@@ -26,6 +26,12 @@ For porting instructions see:
 
 ***
 
+For setting up mod compatibility see:
+
+[Porting Instructions](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Mod-Compatibility-Setup)
+
+***
+
 For building the mission see:
 
 Build with [Powershell](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Build-With-Powershell)<br/>
