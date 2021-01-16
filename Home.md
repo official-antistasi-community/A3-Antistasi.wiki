@@ -28,7 +28,7 @@ For porting instructions see:
 
 For setting up mod compatibility see:
 
-[Porting Instructions](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Mod-Compatibility-Setup)
+[Mod Compatibility Setup](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Mod-Compatibility-Setup)
 
 ***
 
