@@ -78,4 +78,4 @@ In addition if your adding a weapon, you need to add its model name to "logistic
 `["B_static_AT_F" call _classNameToModel, []]` (no unique blacklisted vehicles)
 * Example 2:
 `["B_Mortar_01_F" call _classNameToModel, ["C_Boat_Civil_01_F" call _classNameToModel, "B_Boat_Transport_01_F" call _classNameToModel, "C_Boat_Transport_02_F" call _classNameToModel]]`
-(above mortar is not allowed on boats, so we added them to the blacklist)
+(this mortar is not allowed on boats, so we added the boats to the blacklist)
