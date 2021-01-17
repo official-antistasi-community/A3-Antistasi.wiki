@@ -27,30 +27,39 @@ Note: if the vehicle is covered or closed, you need to add its classname to logi
 To add a cargo type you need to add an entry to logistics_attachmentOffset, this array consists of elements like this
 [Model, Offset from hardpoint, Rotation, Size, Recoil (only for weapons)]
 
-Model: the model same as with vehicles, you can alternatively get this by using classname and this function "_classNameToModel"
-Example: `"Box_NATO_AmmoVeh_F" call _classNameToModel`
 
-Offset: This is the relative offset to the bottom of the cargo you want to load. for the most part its just a bit positive on the Z-axis.Example: [0,0,0.85]
+Model: the model same as with vehicles, you can alternatively get this by using classname and this function "_classNameToModel"
+* Example: `"Box_NATO_AmmoVeh_F" call _classNameToModel`
+
+
+Offset: This is the relative offset to the bottom of the cargo you want to load. for the most part its just a bit positive on the Z-axis.
+* Example: [0,0,0.85]
+
 
 But some vehicles have there center off from cargo plane center, here youd need to adjust the X-axis as well
-    Example: [-0.1,0,0.85]
+* Example: [-0.1,0,0.85]
 
-    Rotation: This is model relative rotation between the vehicle and the cargo, simple trial and error works fine here
-    Example: [1,0,0]
 
-    Size: how many vehicle hardpoints this cargo needs, usually sorted into visual size of how big it is from small (1 node), medium (2) to large (6), you can go beyond this as you see fit.
-    Example: 2
+Rotation: This is model relative rotation between the vehicle and the cargo, simple trial and error works fine here
+* Example: [1,0,0]
 
-    Recoil: This is only needed when the new cargo is a weapon (static) and defines how hard the weapon should affect the vehicle. (leave empty for non-weapon cargo)
-    Example: 500
+
+Size: how many vehicle hardpoints this cargo needs, usually sorted into visual size of how big it is from small (1 node), medium (2) to large (6), you can go beyond this as you see fit.
+* Example: 2
+
+
+Recoil: This is only needed when the new cargo is a weapon (static) and defines how hard the weapon should affect the vehicle. (leave empty for non-weapon cargo)
+* Example: 500
+
 
 so the resulting example array would look like this:
 `["Box_NATO_AmmoVeh_F" call _classNameToModel, [0,0,0.85], [1,0,0], 2]` (the recoil was left out as this is a crate and not a weapon)
 `["Box_NATO_AmmoVeh_F" call _classNameToModel, [0,0,0.85], [1,0,0], 2, 500]` (if left in, works fine too)
 
+
 In addition if your adding a weapon, you need to add its model name to "logistics_weapons" along with a list of blacklisted vehicles its not allowed on (usually empty array)
-Example:
-    `["B_static_AT_F" call _classNameToModel, []]` (no unique blacklisted vehicles)
-Example 2:
-    `["B_Mortar_01_F" call _classNameToModel, ["C_Boat_Civil_01_F" call _classNameToModel, "B_Boat_Transport_01_F" call _classNameToModel, "C_Boat_Transport_02_F" call _classNameToModel]]`
+* Example:
+`["B_static_AT_F" call _classNameToModel, []]` (no unique blacklisted vehicles)
+* Example 2:
+`["B_Mortar_01_F" call _classNameToModel, ["C_Boat_Civil_01_F" call _classNameToModel, "B_Boat_Transport_01_F" call _classNameToModel, "C_Boat_Transport_02_F" call _classNameToModel]]`
 (above mortar is not allowed on boats, so we added them to the blacklist)
