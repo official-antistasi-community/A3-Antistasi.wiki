@@ -2,11 +2,11 @@
 
 To make a vehicle capable to load cargo, use the function "A3A_fnc_logistics_generateHardPoints" to generate a vehicle hard point array (the nodes may be a bit rough).
 Example: `[cursorTarget, [0,-0.7,-0.7],2.1] call A3A_fnc_logistics_generateHardPoints;`
-
+![](https://imgur.com/oBz1s8x)
 This will display visual representation of where the nodes will be and the boundaries of the cargo plane. 
-
+![](https://imgur.com/VZJK5Bp)
 Copy the returned array and put it in logistics_vehicleHardpoints in "fn_logistics_initNodes.sqf".
-
+![](https://imgur.com/ZD0ckoL)
 Remember to verify the nodes by loading a cargo of both node size 1 and 2 in the vehicle afterwards (assuming it has two or more points).
 
 Finally, you need to add in the seats occupied by each node, to do this:
@@ -18,7 +18,8 @@ Finally, you need to add in the seats occupied by each node, to do this:
     `moveout Player; Player moveInCargo [vic, 0]`
 
 Increasing the number at the end until your put back in the first seat, and for each increase fill in the seat number into each node where you collide with the cargo (the nodes go from front to back).
-
+![](https://imgur.com/c9ZrDNZ)
+![](https://imgur.com/OAeBOUa)
 Note: if the vehicle is covered or closed, you need to add its classname to logistics_coveredVehicles at the bottom of fn_logistics_initNodes.sqf
 
 
