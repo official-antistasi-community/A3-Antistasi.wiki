@@ -14,6 +14,6 @@
 
 3. Step: Set up JNL nodes for vehicles
 
-[Missing Link](https://github.com/official-antistasi-community/A3-Antistasi/wiki/)
+[How to setup JNL nodes](https://github.com/official-antistasi-community/A3-Antistasi/wiki/JNL_Setup)
 
 ***
