@@ -12,8 +12,8 @@
 
 ***
 
-3. Step: Set up JNL nodes for vehicles
+3. Step: Set up logistics nodes for vehicles
 
-[How to setup JNL nodes](https://github.com/official-antistasi-community/A3-Antistasi/wiki/JNL_Setup)
+[How to setup logistics nodes](https://github.com/official-antistasi-community/A3-Antistasi/wiki/JNL_Setup)
 
 ***
