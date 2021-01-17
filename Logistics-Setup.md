@@ -2,10 +2,12 @@
 
 To make a vehicle capable to load cargo, use the function "A3A_fnc_logistics_generateHardPoints" to generate a vehicle hard point array (the nodes may be a bit rough).
 Example: `[cursorTarget, [0,-0.7,-0.7],2.1] call A3A_fnc_logistics_generateHardPoints;`
-where the parameters for the function are: 
+where the parameters for the function are:
+``
 0. The vehicle your defining the hard points for
 1. the start of the cargo plane, relative to model center
-2. the length of the cargo plane
+2. the length of the cargo plane`
+``
 
 ![](https://imgur.com/oBz1s8x.png)
 
