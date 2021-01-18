@@ -30,9 +30,9 @@ private _object = "Box_NATO_Wps_F" createVehicle getPos player;
 [_object] call A3A_fnc_logistics_addLoadAction;
 ```
 3) while looking at the vehicle run this command in debug console.
-    `Vic = cursorTarget;`
+    `vic = cursorObject;`
 4) then run this command
-    `moveout Player; Player moveInCargo [vic, 0]`
+    `moveOut player; player moveInCargo [vic, 0]`
 
 Increasing the number at the end until your put back in the first seat, and for each increase fill in the seat number into each node where you collide with the cargo (the nodes go from front to back).
 
