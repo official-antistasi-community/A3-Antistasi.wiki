@@ -67,7 +67,7 @@ _Feel free to add common and strongly defined types here_<br/>
 `<UnitLoadout>` https://community.bistudio.com/wiki/Unit_Loadout_Array<br/>
 
 # Code Params and Return 
-Passing code around as delegates is required event handlers and actions. Specifying the parameters and return of code will be useful in it's required in SQF function. The following syntax is inspired by C# Func<> delegates as C++ delegates are a mess.
+Passing code around as delegates is required event handlers and actions. Specifying the parameters and return of code will be useful in it's required in SQF function. In order to shorten and simplify, `<>` may be omitted if it is not an unnamed struct. The following syntax is inspired by C# Func<> delegates as C++ delegates are a mess.
 ```sqf
 _fnc_paired_selectRandom = {
     (_this apply {_x#0}) selectRandomWeighted (_this apply {_x#1});
@@ -75,7 +75,7 @@ _fnc_paired_selectRandom = {
 ```
 If we wanted to accept a matching param and return signature, it could be expressed as:
 ```noLanguage 
-<CODE< <ARRAY<STRING,SCALAR>>,<STRING> > A select random weighted function.
+<CODE<ARRAY<STRING,SCALAR>,STRING> A select random weighted function.
 ```
 
 # Generic Functions
@@ -87,7 +87,7 @@ _fnc_map_selectRandom = {
 ```
 If we wanted to accept a matching param and return signature, it could be expressed as:
 ```noLanguage 
-<CODE< <Map<T>>,<KeyPair<T>> > A select random weighted function that takes any value type.
+<CODE<Map<T>,KeyPair<T>> A select random weighted function that takes any value type.
 ```
 Sometimes multiple generic types may be required:
 ```sqf
@@ -98,5 +98,5 @@ _fnc_swap = {
 ```
 If we wanted to accept a matching param and return signature, it could be expressed as:
 ```noLanguage 
-<CODE< <T1>,<T2>,<T2,T1> > A select random weighted function that takes any value type.
+<CODE<T1,T2,<T2,T1>> A select random weighted function that takes any value type.
 ```
