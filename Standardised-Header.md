@@ -1,3 +1,4 @@
+For variable types see [Standardised Variable Types](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Standardised-Variable-Types)
 ```sqf
 /*
 Author: Maria Martinez, James Johnson
@@ -15,7 +16,7 @@ Arguments:
     <STRING,ANY> A key-pair as compound type, shorthand by omitting ARRAY.
     <CODE|STRING> Optional input with synonymous types, string compiles into code. (default: {true})
     <STRING> Optional singular String input | <ARRAY> Optional Array input (default: [""])
-    <CODE<STRING,ANY,INTEGER,INTEGER>> Code that returns a string, and takes arguments of any, integer, integer.
+    <CODE<OBJECT,SCALAR,SCALAR,STRING>> Code that takes arguments of an object, a scalar, a scalar, and returns a string.
 
 Return Value:
     <BOOL> If the player will win the next lottery.
