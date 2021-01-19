@@ -35,5 +35,5 @@ Example:
 ```
 * Remove unused fields.
 * `Public: Yes` means this function is not tied to a complex system but can be freely called by other code/debug console.
-* It is not necessary to specify exact code/array structure (just `<CODE>` or `<ARRAY>`). However, a specific structure makes it clear what is expected/returned.
+* It is not necessary to specify [exact code/array structure](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Standardised-Variable-Types) (just `<CODE>` or `<ARRAY>`). However, a specific structure makes it clear what is expected/returned.
 * It is not normal to have 10 arguments. The majority of humans can only [subitise](https://www.dictionary.com/browse/subitize) ~5 items, use that as a guide.
