@@ -23,6 +23,8 @@ These names are based on the return of `typeName` engine command. Variable names
 
 <NIL> Usually used when a function provides no meaningful return.
 <ANY> Accepts any type, including nil.
+<T> Generica Type
+<T#> Generica Type if multiple are required, substitute # with an integer.
 ```
 
 # Varaibles in Arrays
