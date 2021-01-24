@@ -39,6 +39,24 @@ Increasing the number at the end until your put back in the first seat, and for 
 ![](https://imgur.com/c9ZrDNZ.png)
 
 ![](https://imgur.com/OAeBOUa.png)
+Example from vanilla logistics nodes:
+```sqf
+//Offroad
+    ["C_Offroad_01_F" call A3A_fnc_classNameToModel, [
+        // always 1,    location                locked seats
+        [1,             [-0.05,-1.3,-0.72],     []],
+        [1,             [-0.05,-2.3,-0.72],     []]
+    ]],
+```
+```sqf
+//Offroad
+    ["C_Offroad_01_F" call A3A_fnc_classNameToModel, [
+        // always 1,    location                locked seats
+        [1,             [-0.05,-1.3,-0.72],     [3,4]],
+        [1,             [-0.05,-2.3,-0.72],     [1,2]]
+    ]],
+``` Here we fill in the seat number into the empty array in the nodes.
+
 
 Note: if the vehicle is covered or closed, you need to add its classname to logistics_coveredVehicles at the bottom of fn_logistics_initNodes.sqf
 
