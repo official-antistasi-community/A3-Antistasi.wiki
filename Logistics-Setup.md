@@ -41,7 +41,7 @@ Increasing the number at the end until your put back in the first seat, and for 
 ![](https://imgur.com/OAeBOUa.png)
 Example from vanilla logistics nodes:
 ```sqf
-//Offroad
+//Offroad node definitions before adding the blocked seats
     ["C_Offroad_01_F" call A3A_fnc_classNameToModel, [
         // always 1,    location                locked seats
         [1,             [-0.05,-1.3,-0.72],     []],
@@ -49,7 +49,7 @@ Example from vanilla logistics nodes:
     ]],
 ```
 ```sqf
-//Offroad
+//Offroad node definition with the blocked seats added
     ["C_Offroad_01_F" call A3A_fnc_classNameToModel, [
         // always 1,    location                locked seats
         [1,             [-0.05,-1.3,-0.72],     [3,4]],
