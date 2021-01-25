@@ -43,3 +43,10 @@ Build with [Antistasi Dev Deploy](https://github.com/official-antistasi-communit
 For contributing new file or updating old ones, please follow the [Standardised Header](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Standardised-Header) format.<br/>
 Some documented functions are provided in [A3-Antistasi Function library](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_A3-Antistasi)<br/>
 Getting started [Reviewing-Pull-Requests](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Reviewing-Pull-Requests)<br/>
+
+
+
+***
+## Other things not directly related to any of the above:
+
+[Random dev scripts](https://github.com/official-antistasi-community/A3-Antistasi/wiki/random-dev-scripts)<br/>
