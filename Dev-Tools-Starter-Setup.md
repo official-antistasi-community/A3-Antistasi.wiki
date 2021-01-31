@@ -19,7 +19,7 @@ Setting up dev tools and extensions or add-ons can be a pain. Here is a summery 
 # Code Editor Extensions
 
 ## Visual Studio Code
-| Name%Link | Description |
+| Name & Link | Description |
 | - | - |
 | [SQF Language](https://marketplace.visualstudio.com/items?itemName=Armitxes.sqf) | Provides language for SQF extension. |
 | [SQF Wiki](https://marketplace.visualstudio.com/items?itemName=EelisLynne.sqf-wiki) | Hover over command, see explanation. |
@@ -65,7 +65,7 @@ _...\A3-Antistasi\.vscode\settings.json_
 ```
 
 ## Atom
-| Name%Link | Description |
+| Name & Link | Description |
 | - | - |
 | \[name\]\(link to addon\) | Dev's short description |
 
