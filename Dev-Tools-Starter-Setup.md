@@ -26,7 +26,7 @@ Do not use the following to join servers with Battleye enabled!
 | - | - |
 | [SQF Language](https://marketplace.visualstudio.com/items?itemName=Armitxes.sqf) | Provides language for SQF extension. |
 | [SQF Wiki](https://marketplace.visualstudio.com/items?itemName=EelisLynne.sqf-wiki) | Hover over command, see explanation. |
-| [SQFLint](https://marketplace.visualstudio.com/items?itemName=skacekachna.sqflint) | Under lines some errors, quite a few false positives, so take it with a pinch of salt. |
+| [SQFLint](https://marketplace.visualstudio.com/items?itemName=skacekachna.sqflint) | Under lines some errors, quite a few false positives, so take it with a pinch of salt. Do not wait for it to finish Indexing as it will struggle since there is no description.ext in src folder. |
 | [Arma 3 - Open Last RPT](https://marketplace.visualstudio.com/items?itemName=bux578.vscode-openlastrpt) | Ctrl+Shift+P -> `Open Last` -> [enter]: will open the last RPT. |
 | [Save and Run](https://marketplace.visualstudio.com/items?itemName=wk-j.save-and-run) | Requires some config, see bellow. |
 
