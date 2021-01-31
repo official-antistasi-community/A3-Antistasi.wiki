@@ -64,4 +64,9 @@ _...\A3-Antistasi\.vscode\settings.json_
 }
 ```
 
+## Atom
+| Name%Link | Description |
+| - | - |
+| \[name\]\(link to addon\) | Dev's short description |
+
 If you have any questions please get in contact with a member of the Dev-Team
