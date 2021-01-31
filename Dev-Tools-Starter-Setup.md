@@ -32,40 +32,12 @@ Do not use the following to join servers with Battleye enabled!
 
 ### Save and Run
 Allows running a specified script or program when a keybind is pressed, or a specific filetype is saved.
-The extension does provide documentation, but here is an example that I use with this repository. (Edit the WORKSPACE settings. It's already in .gitIgnore)
-_`...\A3-Antistasi\.vscode\settings.json`_
-```json
-{
-  "saveAndRun": {
-    "commands": [
-      {
-      "match": ".sqf",
-      "cmd": "Tools\\\"Antistasi Dev Deploy.exe\"",
-      "useShortcut": false,
-      "silent": true
-      },
-      {
-      "match": ".sqm",
-      "cmd": "Tools\\\"Antistasi Dev Deploy.exe\"",
-      "useShortcut": false,
-      "silent": true
-      },
-      {
-      "match": ".ext",
-      "cmd": "Tools\\\"Antistasi Dev Deploy.exe\"",
-      "useShortcut": false,
-      "silent": true
-      },
-      {
-      "match": ".hpp",
-      "cmd": "Tools\\\"Antistasi Dev Deploy.exe\"",
-      "useShortcut": false,
-      "silent": true
-      }
-    ]
-  }
-}
-```
+The extension does provide documentation, but here is an example that I use with this repository. (Edit the WORKSPACE settings. It's already in .gitIgnore _`...\A3-Antistasi\.vscode\settings.json`_) [Save and Run JSON Example](https://gist.github.com/CalebSerafin/d91c15bfbbf913d13c56e9494abc05ab)
+
+### Antistasi-Dev-Deploy-Configurator
+It is recommended using the configurator to set up map-template filter for Antistasi-Dev-Deploy.exe (So that every save does not update 16+ templates). [ADD Configurator's Wiki w/ download](https://github.com/CalebSerafin/Antistasi-Dev-Deploy/wiki/Antistasi-Dev-Deploy-Configurator)
+
+
 
 ## Atom
 | Name & Link | Description |
