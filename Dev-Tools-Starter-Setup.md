@@ -21,11 +21,11 @@ Setting up dev tools and extensions or add-ons can be a pain. Here is a summery 
 ## Visual Studio Code
 | Name%Link | Description |
 | - | - |
-| [SQF Language](http://steamcommunity.com/sharedfiles/filedetails/?id=623475643) | |
-| [SQF Wiki](http://steamcommunity.com/sharedfiles/filedetails/?id=1908099028) | |
-| [SQFLint](http://steamcommunity.com/sharedfiles/filedetails/?id=450814997) | |
+| [SQF Language](http://steamcommunity.com/sharedfiles/filedetails/?id=623475643) | Provides language for SQF extension. |
+| [SQF Wiki](http://steamcommunity.com/sharedfiles/filedetails/?id=1908099028) | Hover over command, see explanation. |
+| [SQFLint](http://steamcommunity.com/sharedfiles/filedetails/?id=450814997) | Under lines some errors, quite a few false positives, so take it with a pinch of salt. |
 | [Arma 3 - Open Last RPT](http://steamcommunity.com/sharedfiles/filedetails/?id=1231625987) | Ctrl+Shift+P -> `Open Last` -> [enter]: will open the last RPT. |
-| [Save and Run](http://steamcommunity.com/sharedfiles/filedetails/?id=1678581937) | Requies some config, see bellow |
+| [Save and Run](http://steamcommunity.com/sharedfiles/filedetails/?id=1678581937) | Requires some config, see bellow. |
 
 ### Save and Run
 Allows running a specified script or program when a keybind is pressed, or a specific filetype is saved.
