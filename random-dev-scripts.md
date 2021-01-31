@@ -30,5 +30,5 @@ configClasses (configfile >> "CfgWorlds" >> worldName >> "Names") apply {
 };
 _outputData 
 ```
-Credits:Preen and Hakon
+Credits: Preen and Hakon
 --------------------------------------------------------
