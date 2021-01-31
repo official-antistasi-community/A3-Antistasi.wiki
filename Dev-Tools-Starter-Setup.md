@@ -4,17 +4,20 @@ Setting up dev tools and extensions or add-ons can be a pain. Here is a summery 
 | Name | Steam URL |
 | - | - |
 | 3den Enhanced | http://steamcommunity.com/sharedfiles/filedetails/?id=623475643 |
-| ArmaZeusCache | http://steamcommunity.com/sharedfiles/filedetails/?id=1908099028 |
 | CBA_A3 | http://steamcommunity.com/sharedfiles/filedetails/?id=450814997 |
 | Debug Console | http://steamcommunity.com/sharedfiles/filedetails/?id=1231625987 |
 | Enhanced Movement | http://steamcommunity.com/sharedfiles/filedetails/?id=333310405 |
 | Extended Function Viewer | http://steamcommunity.com/sharedfiles/filedetails/?id=1678581937 |
-| Arma Debug Engine | (currently being fixed, do not load) https://steamcommunity.com/sharedfiles/filedetails/?id=1585582292 |
-| Arma Script Profiler | (currently being fixed, do not load) https://steamcommunity.com/sharedfiles/filedetails/?id=1652506957 |
-| Extended Function Viewer | http://steamcommunity.com/sharedfiles/filedetails/?id=1678581937 |
-| Intercept Minimal Dev | http://steamcommunity.com/sharedfiles/filedetails/?id=1645973522 |
 | User Input Menus | http://steamcommunity.com/sharedfiles/filedetails/?id=1673595418 |
 | Zeus Enhanced | http://steamcommunity.com/sharedfiles/filedetails/?id=1779063631 |
+
+Do not use the following to join servers with Battleye enabled!
+| Name | Steam URL |
+| - | - |
+| Intercept Minimal Dev | http://steamcommunity.com/sharedfiles/filedetails/?id=1645973522 |
+| ArmaZeusCache | http://steamcommunity.com/sharedfiles/filedetails/?id=1908099028 |
+| Arma Debug Engine | (currently being fixed, do not load) https://steamcommunity.com/sharedfiles/filedetails/?id=1585582292 |
+| Arma Script Profiler | (currently being fixed, do not load) https://steamcommunity.com/sharedfiles/filedetails/?id=1652506957 |
 
 # Code Editor Extensions
 
