@@ -21,11 +21,11 @@ Setting up dev tools and extensions or add-ons can be a pain. Here is a summery 
 ## Visual Studio Code
 | Name%Link | Description |
 | - | - |
-| [SQF Language](http://steamcommunity.com/sharedfiles/filedetails/?id=623475643) | Provides language for SQF extension. |
-| [SQF Wiki](http://steamcommunity.com/sharedfiles/filedetails/?id=1908099028) | Hover over command, see explanation. |
-| [SQFLint](http://steamcommunity.com/sharedfiles/filedetails/?id=450814997) | Under lines some errors, quite a few false positives, so take it with a pinch of salt. |
-| [Arma 3 - Open Last RPT](http://steamcommunity.com/sharedfiles/filedetails/?id=1231625987) | Ctrl+Shift+P -> `Open Last` -> [enter]: will open the last RPT. |
-| [Save and Run](http://steamcommunity.com/sharedfiles/filedetails/?id=1678581937) | Requires some config, see bellow. |
+| [SQF Language](https://marketplace.visualstudio.com/items?itemName=Armitxes.sqf) | Provides language for SQF extension. |
+| [SQF Wiki](https://marketplace.visualstudio.com/items?itemName=EelisLynne.sqf-wiki) | Hover over command, see explanation. |
+| [SQFLint](https://marketplace.visualstudio.com/items?itemName=skacekachna.sqflint) | Under lines some errors, quite a few false positives, so take it with a pinch of salt. |
+| [Arma 3 - Open Last RPT](https://marketplace.visualstudio.com/items?itemName=bux578.vscode-openlastrpt) | Ctrl+Shift+P -> `Open Last` -> [enter]: will open the last RPT. |
+| [Save and Run](https://marketplace.visualstudio.com/items?itemName=wk-j.save-and-run) | Requires some config, see bellow. |
 
 ### Save and Run
 Allows running a specified script or program when a keybind is pressed, or a specific filetype is saved.
