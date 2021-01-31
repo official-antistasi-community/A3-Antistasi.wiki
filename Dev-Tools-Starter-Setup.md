@@ -1,0 +1,67 @@
+Setting up dev tools and extensions or add-ons can be a pain. Here is a summery of links and copy-paste solutions.
+
+# Arma 3 Dev Extensions
+| Name | Steam URL |
+| - | - |
+| 3den Enhanced | http://steamcommunity.com/sharedfiles/filedetails/?id=623475643 |
+| ArmaZeusCache | http://steamcommunity.com/sharedfiles/filedetails/?id=1908099028 |
+| CBA_A3 | http://steamcommunity.com/sharedfiles/filedetails/?id=450814997 |
+| Debug Console | http://steamcommunity.com/sharedfiles/filedetails/?id=1231625987 |
+| Enhanced Movement | http://steamcommunity.com/sharedfiles/filedetails/?id=333310405 |
+| Extended Function Viewer | http://steamcommunity.com/sharedfiles/filedetails/?id=1678581937 |
+| Arma Debug Engine | (currently being fixed, do not load) https://steamcommunity.com/sharedfiles/filedetails/?id=1585582292 |
+| Arma Script Profiler | (currently being fixed, do not load) https://steamcommunity.com/sharedfiles/filedetails/?id=1652506957 |
+| Extended Function Viewer | http://steamcommunity.com/sharedfiles/filedetails/?id=1678581937 |
+| Intercept Minimal Dev | http://steamcommunity.com/sharedfiles/filedetails/?id=1645973522 |
+| User Input Menus | http://steamcommunity.com/sharedfiles/filedetails/?id=1673595418 |
+| Zeus Enhanced | http://steamcommunity.com/sharedfiles/filedetails/?id=1779063631 |
+
+# Code Editor Extensions
+
+## Visual Studio Code
+| Name%Link | Description |
+| - | - |
+| [SQF Language](http://steamcommunity.com/sharedfiles/filedetails/?id=623475643) | |
+| [SQF Wiki](http://steamcommunity.com/sharedfiles/filedetails/?id=1908099028) | |
+| [SQFLint](http://steamcommunity.com/sharedfiles/filedetails/?id=450814997) | |
+| [Arma 3 - Open Last RPT](http://steamcommunity.com/sharedfiles/filedetails/?id=1231625987) | Ctrl+Shift+P -> `Open Last` -> [enter]: will open the last RPT. |
+| [Save and Run](http://steamcommunity.com/sharedfiles/filedetails/?id=1678581937) | Requies some config, see bellow |
+
+### Save and Run
+Allows running a specified script or program when a keybind is pressed, or a specific filetype is saved.
+The extension does provide documentation, but here is an example that I use with this reposiory. (Edit the WORKSPACE settings. It's already in .gitIgnore)
+_...\A3-Antistasi\.vscode\settings.json_
+```json
+{
+  "saveAndRun": {
+    "commands": [
+      {
+      "match": ".sqf",
+      "cmd": "Tools\\\"Antistasi Dev Deploy.exe\"",
+      "useShortcut": false,
+      "silent": true
+      },
+      {
+      "match": ".sqm",
+      "cmd": "Tools\\\"Antistasi Dev Deploy.exe\"",
+      "useShortcut": false,
+      "silent": true
+      },
+      {
+      "match": ".ext",
+      "cmd": "Tools\\\"Antistasi Dev Deploy.exe\"",
+      "useShortcut": false,
+      "silent": true
+      },
+      {
+      "match": ".hpp",
+      "cmd": "Tools\\\"Antistasi Dev Deploy.exe\"",
+      "useShortcut": false,
+      "silent": true
+      }
+    ]
+  }
+}
+```
+
+If you have any questions please get in contact with a member of the Dev-Team
