@@ -33,6 +33,7 @@ Example:
 */
 
 ```
+* Maintainer is the person/people who (mostly) knows how the current code works. People who contributed: Localisation; Refactors; Small bug; etcetera; fixes do not go here. The maintainer list is updated when the code has rewritten/overhauled by a new person/people and the previous maintainer(s) will not be able to assist in troubles concerning the current code.
 * Remove unused fields.
 * `Public: Yes` means this function is not tied to a complex system but can be freely called by other code/debug console.
 * It is not necessary to specify [exact code/array structure](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Standardised-Variable-Types) (just `<CODE>` or `<ARRAY>`). However, a specific structure makes it clear what is expected/returned.
