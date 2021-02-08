@@ -1,7 +1,7 @@
 For variable types see [Standardised Variable Types](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Standardised-Variable-Types)
 ```sqf
 /*
-Author: Maria Martinez, James Johnson
+Maintainer: Maria Martinez, James Johnson
     Calculates the logarithmic mean of the arguments.
     Places a marker on the map where Petros is not standing.
     Finally, concludes whether the player will win the next lottery.
