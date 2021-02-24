@@ -20,6 +20,7 @@ These names are based on the return of `typeName` engine command. Variable names
 <NAMESPACE> storageLocation
 <DIARY_RECORD> howToGetStartedGuide
 <TASK> defendPetros
+<HASHMAP> vehicleEnums
 
 <NIL> Usually used when a function provides no meaningful return.
 <ANY> Accepts any type, including nil.
@@ -63,7 +64,7 @@ _Feel free to add common and strongly defined types here_<br/>
 `<Pos#>` A collection of scalars where # represents the number of dimensions: `[4,2,0]`<br/>
 `<Vec#>` A collection of scalars where # represents the number of dimensions: `[4,2,0]`<br/>
 `<KeyPair>` A key-value pair. Use in `getVariable`, and `hashMap get x`_(A3 v2.01)_: `["keyName",someValueOfAnyType]`<br/>
-`<Map>` An unordered array of key-value pairs. Use in `createHashMapFromArray` _(A3 v2.01)_: `[["key1",value1],["key2",value2]]`<br/>
+`<Map>` An unordered array of key-value pairs. Use in `createHashMapFromArray`: `[["key1",value1],["key2",value2]]`<br/>
 `<KeyPair<T>>` A key-value pair where all values are of the same defined type.<br/>
 `<Map<T>>` An unordered array of key-value pairs. Values' type are specified: `[["key1",0.5],["key2",0.9]]`<br/>
 `<UnitLoadout>` https://community.bistudio.com/wiki/Unit_Loadout_Array<br/>
