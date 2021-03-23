@@ -90,7 +90,7 @@ Run as local. Spawns a loaded, loading enabled, loot box the same way they spawn
 ```sqf
 _boxX = NATOAmmoBox createVehicle getPos Player;
 [_boxX] spawn A3A_fnc_fillLootCrate;
-_boxX call jn_fnc_logistics_addAction;
+_boxX call A3A_fnc_logistics_addLoadAction;
 ```
 
 ### Remove item from arsenal
