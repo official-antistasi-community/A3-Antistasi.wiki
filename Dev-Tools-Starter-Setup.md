@@ -26,6 +26,11 @@ Do not use the following to join servers with Battleye enabled!
 | - | - |
 | [SQF Language](https://marketplace.visualstudio.com/items?itemName=Armitxes.sqf) | Provides language for SQF extensions and highlighting. |
 | [SQF Wiki](https://marketplace.visualstudio.com/items?itemName=EelisLynne.sqf-wiki) | Hover over command, see explanation. |
+| [Arma 3 CfgFunctions](https://marketplace.visualstudio.com/items?itemName=HkonRRydland.a3cfgfunctions) | Lets you have Auto completion, function peeking, and header preview for mission functions |
+| [Github Pull Requests and issues](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github) | Review and manage your GitHub pull requests and issues directly in VS Code |
+| [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens) | Supercharge the Git capabilities built into Visual Studio Code |
+| [Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare) | Real-time collaborative development from the comfort of your favorite tools. |
+| [File Header Comment](https://marketplace.visualstudio.com/items?itemName=doi.fileheadercomment) | Insert File Header Comment such as date, time |
 | [SQFLint](https://marketplace.visualstudio.com/items?itemName=skacekachna.sqflint) | Under lines some errors, quite a few false positives, so take it with a pinch of salt. Do not wait for it to finish Indexing as it will struggle since there is no description.ext in src folder. |
 | [Arma 3 - Open Last RPT](https://marketplace.visualstudio.com/items?itemName=bux578.vscode-openlastrpt) | Ctrl+Shift+P -> `Open Last` -> [enter]: will open the last RPT. |
 | [Save and Run](https://marketplace.visualstudio.com/items?itemName=wk-j.save-and-run) | Requires some config, see bellow. |
