@@ -100,6 +100,16 @@ private _arsenalTab = "rhs_weap_Izh18" call jn_fnc_arsenal_itemType;
 [_arsenalTab,"rhs_weap_Izh18",-1] call jn_fnc_arsenal_removeItem;
 ```
 
+### Remove Array of Items from arsenal
+Run as server. Removes an Array of Items.
+For Example: **UnlockedHandguns**
+```sqf
+{
+   private _tab = _x call  jn_fnc_arsenal_itemType;
+  [_tab,_x,-1] call jn_fnc_arsenal_removeItem;
+} forEach someArrayOfTypes;
+```
+
 ### Add initialRebelEquipment
 Run as server. Adds all initialRebelEquipment again, for cases as mission started without ace, to add missing items.
 
@@ -112,6 +122,34 @@ Run as server. Adds all initialRebelEquipment again, for cases as mission starte
 Run as server. Changes the interval of the group cleaner function.
 ```sqf
 debug_cleanGroupDelay = 60;
+```
+
+### Force spawn Missions
+Run local. Spawns a Mission if allowed by current conditions.
+Marker/Locations is a String, its case-sensitive, use Markertext command or CitiesX to find Names.
+
+Missions:
+
+**A3A_fnc_LOG_Ammo Ammotruck** Outposts,
+
+**A3A_fnc_LOG_Salvage** Seaports,
+
+**A3A_fnc_LOG_Supplies** CitiesX,
+
+**A3A_fnc_AS_Official** Airports,
+
+**A3A_fnc_AS_Traitor** Towns,
+
+**A3A_fnc_CON_Outpost** Outpost/Control Markers,
+
+**A3A_fnc_DES_Vehicle** Airports,
+
+**A3A_fnc_RES_Prisoners** Outposts,
+
+**A3A_fnc_RES_Refugees** CitiesX,
+
+```sqf
+[["Marker/Locations"],"Mission"] remoteExec ["A3A_fnc_scheduler",2]
 ```
 
 ### JNL Position Grabber
