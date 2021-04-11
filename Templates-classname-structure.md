@@ -19,7 +19,7 @@ with this we can then compose our 'classname' for an occupant military squadlead
 
 # vehicles
 
-too use the vehicles of the faction you need to get it from the faction templates
+to use the vehicles of the faction you need to get it from the faction templates
 
 to give an example, say you want to  get the basic vehicles from a faction you would do
 
@@ -27,7 +27,7 @@ to give an example, say you want to  get the basic vehicles from a faction you w
 private _basicVehicles = faction_${faction} getVariable ["vehiclesBasic", []];
 ```
 
-replacing ${faction} with on off these: `occ`, `inv`, `rebel`, or `civ`
+replacing ${faction} with one off these: `occ`, `inv`, `rebel`, or `civ`
 
 all templates vehicles are supplied as arrays, and currently we only use the first ellement of this array, so add ``select 0`` to the end of the line to replicate current antistasi behavior.
 
