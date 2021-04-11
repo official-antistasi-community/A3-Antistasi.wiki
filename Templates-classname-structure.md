@@ -11,7 +11,7 @@ in templates you can see examples of type and unitType like this,
 where ``_prefix = "militia"`` would be our type ``militia``
 and in ``_unitTypes = [...`` we see the strings `"SquadLeader"` etc. theses would be our unitTypes like `Squadleader`
 
-![Templates.png](https://ibb.co/42w8Hfq)
+![Templates.png](https://i.ibb.co/XDf7q4Q/templates.png)
 
 with this we can then compose our 'classname' for an occupant military squadleader as `loadouts_occ_military_Squadleader`
 
@@ -31,6 +31,6 @@ replacing ${faction} with on off these: `occ`, `inv`, `rebel`, or `civ`
 
 all templates vehicles are supplied as arrays, and currently we only use the first ellement of this array, so add ``select 0`` to the end of the line to replicate current antistasi behavior.
 
-![Templates2.png](https://ibb.co/sWHWvXJ)
+![Templates2.png](https://i.ibb.co/2ZNZ7pY/templates2.png)
 
 as you can see from the picture above for vanilla nato you would get an array with the blufor quadbike in it.
