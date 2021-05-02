@@ -1,4 +1,4 @@
-See Street Artist Generation for starting up the editor.
+See [Street Artist Generation](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Street-Artist-Generation) for starting up the editor.
 
 # Connection Tool<br/>
 'click'-Select &amp; connect roads<br/>
