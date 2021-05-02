@@ -20,6 +20,7 @@
 
 # 🗺 Generate navGridDB & Open Street Artist
 Executing `[] spawn A3A_fnc_NG_main` will run with default settings.<br/>
+Looking down gives the best performance during this process. You can lower render distance if it helps.<br/>
 However, you may need to tweak some arguments depending on the simplification level required for the map.<br/>
 ### ⚙ A3A_fnc_NG_main Arguments:
 1.  <SCALAR> Max drift is how far the simplified line segment can stray from the road in metres. (Default = 50)
