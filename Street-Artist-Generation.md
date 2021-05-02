@@ -9,11 +9,11 @@
 7.  Press `Esc` on your keyboard to open debug console.
 8.  Paste `[50,15] spawn A3A_fnc_NG_main` into big large debug window.
 9.  Click the button `Local Exec`.
-10. Wait for it to start drawing markets
-11. Open a new file.
-12. Paste into the new file.
-13. Save.
-
+10. Exit Debug Console, look down, and open map.
+11. Wait for it to start drawing markers.
+12. Open a new file.
+13. Paste into the new file.
+14. Save.
 
 ***
 ***
