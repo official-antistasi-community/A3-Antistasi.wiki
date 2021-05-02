@@ -1,4 +1,4 @@
-### Quick Start Guide
+# 🚀 Quick Start Guide
 0.  Run Arma 3.
 1.  Make an empty mp-mission on any map (community or official) with just one player.
 2.  Save and close the editor.
@@ -14,15 +14,9 @@
 12. Paste into the new file.
 13. Save.
 
-<br/>
-<br/>
 
 ***
 ***
-*Visual Studio Code has a markdown preview button in the top-right corner.*
-<br/>
-<br/>
-
 
 # 🗺 Generate navGridDB & Open Street Artist
 Executing `[] spawn A3A_fnc_NG_main` will run with default settings.<br/>
@@ -63,18 +57,15 @@ You will need to update these variables if using street artist editor:<br/>
 `A3A_NGSA_dotBaseSize = 1.2;`<br/>
 `A3A_NGSA_lineBaseSize = 4;`<br/>
 
-### 🆓 Presents:
+### 🆓 Presets:
 * Inspect road network overview `[6,true,false,0,1] spawn A3A_fnc_NG_draw_main;`
 * Inspect Junctions `[1,false,false,0.4,0.8] spawn A3A_fnc_NG_draw_main;`
 * Only road dots and islands: `[0,false,false,0.8,1] spawn A3A_fnc_NG_draw_main;`
 * Only large lines and distances: `[6,false,true,0,0] spawn A3A_fnc_NG_draw_main;`
 
 # 🔎 Further Reading
-See [Steet Artist Editor](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Street-Artist-Editor) for GIFs and hotkeys.
-You can find further satisfying and accurate documentation on all sorts of things by looking into the headers of files in `./functions/NavGridPP/`.
-
-<br/>
-<br/>
+See [Steet Artist Editor](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Street-Artist-Editor) for GIFs and hotkeys.<br/>
+You can find further satisfying and accurate documentation on all sorts of things by looking into the headers of files in `./functions/NavGridPP/`.<br/>
 
 ***
 
