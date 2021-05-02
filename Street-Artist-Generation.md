@@ -7,7 +7,7 @@
 5.  Start host LAN multiplayer.
 6.  Run and join the mission.
 7.  Press `Esc` on your keyboard to open debug console.
-8.  Paste `[50,15] spawn A3A_fnc_NG_main` into big large debug window.
+8.  Paste `[] spawn A3A_fnc_NG_main` into big large debug window.
 9.  Click the button `Local Exec`.
 10. Exit Debug Console, look down, and open map.
 11. Wait for it to start drawing markers.
