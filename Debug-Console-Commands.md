@@ -84,6 +84,13 @@ Run as local. Change the support values of the closest city to you. Values can b
 [gov, reb, getPos player] remoteExec ["A3A_fnc_citySupportChange", 2];
 ```
 
+### Start an attack
+Run as server. Will start the process of selecting a target for an attack and attacking it for the given side (side can be Invaders or Occupants).
+This might result in the other side counterattack and take something or four smaller attacks instead of one big attack mission.
+```sqf
+[side] spawn A3A_fnc_rebelAttack;
+```
+
 ## Advanced Commands
 ### Spawn loot box
 Run as local. Spawns a loaded, loading enabled, loot box the same way they spawn in outposts.
