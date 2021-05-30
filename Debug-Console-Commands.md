@@ -56,7 +56,7 @@ Run as local. Forces the UI bar to update.
 ### Nearest Marker
 Run as local. Prints nearest marker in a hint on screen.
 ```sqf
-hint ([markersX, getPos player] call BIS_fnc_nearestPosition);
+["Nearest Marker", format ["%1",([markersX, player] call BIS_fnc_nearestPosition)]] call A3A_fnc_customHint;
 ```
 
 ### Flip Marker
