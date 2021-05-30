@@ -178,6 +178,10 @@ repairs the building that you are looking at.
 ```sqf
 [cursorObject] remoteExec ["A3A_fnc_repairRuinedBuilding", 2]
 ```
+repairs all buildings in the area of a marker.
+```sqf
+{ [_x, true] remoteExec ["A3A_fnc_repairRuinedBuilding", 2] } forEach (destroyedBuildings inAreaArray "marker")
+```
 
 ### Vanilla Revive
 Run as local, will revive you and remove any damage.
