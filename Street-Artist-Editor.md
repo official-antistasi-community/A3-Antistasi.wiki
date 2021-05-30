@@ -1,4 +1,4 @@
-See `Please Read Me.md` for starting up the editor.<br/>
+See [Street Artist Generation](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Street-Artist-Generation) for starting up the editor.<br/>
 
 *Help for the Editor's functions is provided in-game.*<br/>
 *However, there are guidelines for creating A3-Antistasi navGrids.*<br/>
