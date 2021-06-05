@@ -18,7 +18,7 @@ No, Antistasi does not need any DLCs of ArmA 3 to work. But as some maps are con
 
 ## Are there official server to play on?
 
-Yes, we provide two official server to play on for anyone. These are moderated and serviced by our team of admins and should be available anytime. You can find the server addresses on our website (Add link here) or by searching the server browser for Official Antistasi Server.
+Yes, we provide two official server to play on for anyone. These are moderated and serviced by our team of admins and should be available anytime. You can find the server information on our [discord](https://discord.gg/TYDwCRKnKX) or by searching the server browser for "Antistasi Community Server".
 
 ## The mission mentions something about membership, what does this mean?
 
