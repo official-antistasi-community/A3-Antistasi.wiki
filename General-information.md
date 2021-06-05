@@ -6,7 +6,7 @@ Antistasi is a mission for the game [ArmA 3](https://store.steampowered.com/app/
 
 ## How can I get Antistasi?
 
-You can get Antistasi here on the Github release page (Add the link) or from the Steam Workshop (Add the link), while the recommend one changes depending on what you want. If you want to play it personally on your computer, get it from Steam, if you need the data to upload it to a server or want to mod it, get it from the release page.
+You can get Antistasi here on the [Github release page](https://github.com/official-antistasi-community/A3-Antistasi/releases/) or from the [Steam Workshop](https://steamcommunity.com/id/OfficialAntiStasiCommunity/myworkshopfiles/), while the recommend one changes depending on what you want. If you want to play it personally on your computer, get it from Steam, if you need the data to upload it to a server or want to mod it, get it from the release page.
 
 ## How much does Antistasi cost?
  
