@@ -30,7 +30,7 @@ Inventory size doesen't matter on these, most have maximumLoad = 7000;.
 
 Keep in mind that if you use a different crate model you need to add nodes for it. [Logistics nodes](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Logistics-Setup)
 
-##Vehicles
+## Vehicles
 
 **vehiclesBasic:** The smallest vehicle a faction has, usually around 2 seats (driver + passenger), a quad for example.
 
@@ -40,9 +40,50 @@ Keep in mind that if you use a different crate model you need to add nodes for i
 
 **vehiclesTrucks:** Trucks, these should have a good amount of seats.
 
-**vehiclesCargoTrucks:** Trucks, these only need to be able to load stuff, seats are optional.
+**vehiclesAmmoTrucks:** An ammotruck.
 
+**vehiclesRepairTrucks:** A repairtruck.
 
-**vehiclesCargoTrucks:** Trucks, these only need to be able to load stuff, seats are optional.
+**vehiclesFuelTrucks:** A fueltruck.
 
-**vehiclesCargoTrucks:** Trucks, these only need to be able to load stuff, seats are optional.
+**vehiclesMedical:** A medical vehicle.
+
+**vehiclesAPCs:** Armored vehicles, tougher than LightArmedVehicle, needs to be able to load troops.
+
+**vehiclesTanks:** A tank.
+
+**vehiclesAA:** an AA vehicle.
+
+**vehiclesTransportBoats:** a boat used for transporting troops, needs to be able to load troops.
+
+**vehiclesGunBoats:** an armed boat used at seaports and for transporting troops, needs to be able to load troops.
+
+**vehiclesAmphibious:** an amphibious vehicle, needs to be able to load troops.
+
+**vehiclesPlanesCAS:** a plane used for airstrikes and casroutine, should be able to take out vehicles.
+
+**vehiclesPlanesAA:** a plane used against airvehicles, should be able to shoot down air vehicles.
+
+**vehiclesPlanesTransport:** a plane used for paradropping, can be left empty if there is nothing suitable.
+
+**vehiclesHelisLight:** a light patrol helicopter, at best unarmed, spawns on helipads at outposts/airbases.
+
+**vehiclesHelisTransport:** a transport helicopter, should be unarmed, MGs for self defense are fine.
+
+**vehiclesHelisAttack:** an armed helicopter, should be armed, at best try to balance the amount of heavyly armed helicopters to lightly armed helicopters.
+
+**vehiclesArtillery:** artillery vehicle, used on war higher level artillery strikes, needs vehicle magazines defined.
+
+**uavsAttack:** an armed UAV, needs to be an air vehicle.
+
+**uavsPortable:** a small UAV, used for SF groups, needs to be an air vehicle.
+
+**vehiclesMilitiaLightArmed:** same as VehicleLightArmed, used by militia and used as roadblock vehicle, at best not the same class as VehicleLightArmed.
+
+**vehiclesMilitiaTrucks:** same as vehiclesTrucks, used by militia should have a good amount of seats, at best not the same class as vehiclesTrucks.
+
+**vehiclesMilitiaCars:** same as VehicleLightUnarmed, used by militia, at best not the same class as VehicleLightUnarmed.
+
+**vehiclesPolice:** a police car, used by police, should be able to carry troops.
+
+//Todo finish this, add Loadout Guide
