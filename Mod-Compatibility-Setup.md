@@ -2,7 +2,7 @@
 
 1. Step: set up mod detection:
 
-[Missing Link](https://github.com/official-antistasi-community/A3-Antistasi/wiki/)
+[Mod Detection Guide](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Add-Mod-Detection)
 
 ***
 
