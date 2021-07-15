@@ -1,6 +1,6 @@
 ***
 
-1. Step: set up mod detection:
+1. Step: Set up mod detection:
 
 [Mod Detection Guide](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Add-Mod-Detection)
 
