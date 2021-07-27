@@ -8,10 +8,7 @@ you have.
 ## [▶ Debug Console Commands](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Debug-Console-Commands)
 _These commands are single liners that do various things, mostly with Antistasi's functions._
 
-
-## [📕 General information](https://github.com/official-antistasi-community/A3-Antistasi/wiki/General-information)
-_General information and FAQs_
-
+## [📕 FAQ and General information](https://github.com/official-antistasi-community/A3-Antistasi/wiki/General-information)
 
 ## [💱 Localisation Instructions](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Languages-and-Localisation)
 
