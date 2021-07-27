@@ -42,10 +42,10 @@ Both run as local. First adds x to your personal money, Second adds HR and Money
 ```
 
 ### Prestige / Aggro
-Run as local. Adds the values specified in place of gov and inv to the aggro value - max number is 100. Negative numbers subtract, both must be filled (even if it is a 0).
-timegov and timeinf are times in minutes over which the aggro effect will be lasting.
+Run as local. Adds the specified aggro amount (-100 to 100) to the aggression of the specified side, with falloff over the specified time in minutes.
+Side must be **Occupants** or **Invaders**.
 ```sqf
-[[gov, timegov], [inv, timeinv]] remoteExec ["A3A_fnc_prestige",2];
+[side, aggroAmount, aggroTime] remoteExec ["A3A_fnc_addAggression",2];
 ```
 
 ### Force update UI
