@@ -12,6 +12,13 @@ boxX setPos (getPos player);
 fireX setPos (getPos player);
 ```
 
+### Rebuild HQ at player location
+Run as local. This teleports Petros to your position and then executes the "Build HQ" command.
+```sqf
+[getpos player] remoteExec ["A3A_fnc_createPetros", 2];
+[] remoteExec ["A3A_fnc_buildHQ", 2];
+```
+
 ### Force Commander
 Both run as Local. The first one makes you the commander, the second makes the person you are looking at commander.
 ```sqf
