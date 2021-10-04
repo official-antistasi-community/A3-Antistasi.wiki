@@ -206,6 +206,8 @@
   11. UUID append cachedClockSequenceAndNode
   10. return UUID
 
+  The caller will also be able to request for a UUID directly in string form. In this case, the saved string of cachedClockSequenceAndNode can be used, saving the time of formatting 16 hexadecimal digits.
+
 ## UUID Pooling
   UUID get methods can utilise pooling to reduce the overhead of fetching single or bulk UUIDs. The pool can be increased periodically by a background process. If the pool is empty, fresh UUIDs be generated. Callers can also request a fresh UUID if so desired (For time recording purposes). Requesting a fresh UUID will not require the pool to be dropped.<br/>
   <br/>
