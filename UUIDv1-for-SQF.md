@@ -130,25 +130,27 @@
   MAC address is not available. It is replaced by mostly stable sources:
   1. Clients will use `origin 0`. This is regenerated if the steam64 changes (swapping profile.vars)
   2. Dedicated servers will use `origin 1`. This is regenerated if the serverName changes.
-  3. Headless clients will use `origin 1`. This is regenerated every mission join.
+  3. Headless clients will use `origin 1`. This is regenerated if the serverName changes.
 
   Problems and Solutions:
   1. Steam64s are not available before the player object has been initialised on clients. This is mitigated by caching the steam64 in the profileNamespace.
   2. If the steam64 is not available in the profileNamespace when a UUID is requested before the player object exists, the client will use `origin 2`. The initialSystemTimeUTC is not used as this node will only need to be valid for an extremely short time period, therefore the time segments will be sufficiently close.
+  3. A clientOwner collision in origin 1 would be very likely due to only 16 IDs. Therefore, headless clients are manually assigned IDs by the server to ensure there is no collision. This means that when it's not cached and before it's assigned, HCs will use `origin 2`.
 
 ## Cached and Saved Values
 ### Within Runtime
   * counter (scalar)
   * clockSequence (scalar)
-  * origin ⨂ node (array and hexadecimal string)
-  * variant ⨂ clockSequence ⨂ origin ⨂ node (array and hexadecimal string)
+  * origin ⨂ node (array)
+  * variant ⨂ clockSequence ⨂ origin ⨂ node (array)
 ### In profileNamespace
   * systemTimeUTC (array)
   * clockSequence (scalar)
   * origin (scalar)
-  * origin ⨂ node (array and hexadecimal string)
+  * origin ⨂ node (array)
   * steam64 (string)
   * serverName (string)
+  * headlessClientID (scalar)
 
 ## Algorithms for Producing the Node
 ### Origin 0
@@ -166,26 +168,25 @@
 ### Origin 1
   1. days and hours will be extracted from systemTimeUTC at generation.
   2. days will be decremented and limited between `0`→`9`.
-  3. timePart will be equal to `(days * 24 + hours)` (~`2^8`).
-     This is based on the idea that most servers will update their mission around a week (especially servers that they copy another server's name).
-  4. The serverName will be converted to an array of scalars. Server names have a max length of ~63 characters.
-  5. Each element will be limited between `0`→`255` (`2^8`). This is to avoid overflowing to infinity when adding.
-  6. 4 buckets will be created 0→3.
-  7. Elements will be added to buckets in sequence.
+  3. timePart will be equal to `(days * 24 + hours)` (~`2^8`). This is based on the idea that most servers will update their mission around a week (especially servers that they copy another server's name).
+  4. serverName will be hashed using `hashValue`. This results a 11 character string of base64. NOTE: the last character will have a lower range than the rest, so only 10 full characters.
+  5. Each of first 8 characters will be converted from base64, this will be an array of 8 items `0`→`63`.
+  6. 4 buckets will be created (0→3).
+  7. The 8 values will be combined into 4 buckets. Each pair of values will be combined by `item1<<6 + item2`.
   8. Each bucket will be limited between `0`→`255` (`2^8`).
-  9. clientOwner will be limited between `1`→`15` (`2^4`). Only if the machine is a dedicated server, the clientOwner will be 0.
+  9. headlessClientID will be limited between `1`→`15` (`2^4`). This is assigned manually from the server. Server uses 0. Theses are statically mapped by HC name.
   10. origin code is 1.
-  11. The return value will be `[origin<<20 + clientOwner<<16 + time<<8 + bucket#0, bucket#1<<16 + bucket#2<<8 + bucket#3]`.
+  11. The return value will be `[origin<<20 + headlessClientID<<16 + time<<8 + bucket#0, bucket#1<<16 + bucket#2<<8 + bucket#3]`.
 
 > `<<`, `>>` – Bit shifts are implemented by multiplying by a positive or negative power of 2.
 
 > `#` – Select element from a zero-based list.
 
 ### Origin 2
-  1. The serverName will be converted to an array of scalars. Server names have a max length of ~63 characters.
-  2. Each element will be limited between `0`→`255` (`2^8`). This is to avoid overflowing to infinity when adding.
-  3. 4 buckets will be created 0→3.
-  4. Elements will be added to buckets in sequence.
+  1. serverName will be hashed using `hashValue`. This results a 11 character string of base64. NOTE: the last character will have a lower range than the rest, so only 10 full characters.
+  2. Each of first 8 characters will be converted from base64, this will be an array of 8 items `0`→`63`.
+  3. 4 buckets will be created (0→3).
+  4. The 8 values will be combined into 4 buckets. Each pair of values will be combined by `item1<<6 + item2`.
   5. Each bucket will be limited between `0`→`255` (`2^8`).
   6. clientOwner will be limited between `0`→`4095` (`2^12`).
   7. origin code is 2.
