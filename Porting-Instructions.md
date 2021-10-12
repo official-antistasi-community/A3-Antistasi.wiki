@@ -10,4 +10,4 @@ The following guides should point you in the right direction: [Mod Compatibility
 **There are currently no other porting instructions available. Please ask us on discord for clear instructions**
 
 # Maps being considered
-https://docs.google.com/spreadsheets/d/18SQCwXzGA8WoxCz8YBgBHZgEu1-uXQmqTMqCxQpADRQ/edit#gid=0
+[Maps](https://docs.google.com/spreadsheets/d/18SQCwXzGA8WoxCz8YBgBHZgEu1-uXQmqTMqCxQpADRQ/edit#gid=0)
