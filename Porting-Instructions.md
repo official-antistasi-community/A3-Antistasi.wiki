@@ -8,3 +8,6 @@ All mods that are used for the mission or that you may want to add in the future
 The following guides should point you in the right direction: [Mod Compatibility Setup](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Mod-Compatibility-Setup)
 # Other Porting Instructions
 **There are currently no other porting instructions available. Please ask us on discord for clear instructions**
+
+# Maps being considered
+https://docs.google.com/spreadsheets/d/18SQCwXzGA8WoxCz8YBgBHZgEu1-uXQmqTMqCxQpADRQ/edit#gid=0
