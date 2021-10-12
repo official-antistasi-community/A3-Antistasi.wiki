@@ -11,3 +11,6 @@ The following guides should point you in the right direction: [Mod Compatibility
 
 # Maps being considered
 [Maps](https://docs.google.com/spreadsheets/d/18SQCwXzGA8WoxCz8YBgBHZgEu1-uXQmqTMqCxQpADRQ/edit#gid=0)
+
+# Hints and tricks
+To check that you have all the assets, make a composition of the assets from a completed map, then load it in the new map.
