@@ -1,5 +1,4 @@
-# Factions and Template Overview
-This is the overview of the factions which are being used based on the map/modset active.
+## This is the overview of the factions which are being used based on the map/modset active.
 
 To make sure you have all the assets loaded, click on the links which direct you to the Steam Workshop Item containing the dependencies.
 
