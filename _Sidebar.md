@@ -3,3 +3,4 @@
 * [Localization](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Languages-and-Localisation)
 * [Standardised Header](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Standardised-Header)
 * [A3-Antistasi Function Library](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_A3-Antistasi)
+* [Factions and Template Overview](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Factions-and-Template-Overview)
