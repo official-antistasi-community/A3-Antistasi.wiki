@@ -20,8 +20,8 @@ $ = Placeholder that will be replaced in the future
 | [Altis](https://antistasi.de/Altis)  | AAF/CSAT  | See Arid  | See Arid  |  AAF/TKA East |  See Arid |  See Arid |
 | [Anizay](https://antistasi.de/Anizay)  | See Arid  | See Arid  | See Arid  |  See Arid |  See Arid |  See Arid |
 | [Cam Lao Nam](https://antistasi.de/CamLaoNam)  | See Tropical  | See Tropical  | See Tropical  |  See Tropical | See Tropical  | See Tropical  |
-| [Chernarus summer](https://antistasi.de/Cherno-Summer)  | See Temperate  | See Temperate  |  See Temperate | See Temperate  |  See Temperate |  See Temperate |
-| [Chernarus winter](https://antistasi.de/Cherno-Winter)  |  See Arctic |  See Arctic | See Arctic  | See Arctic  | See Arctic  |  See Arctic |
+| [Chernarus summer](https://antistasi.de/Cherno-Summer)  | See Temperate  | See Temperate  |  CDF/AFRF | See Temperate  |  See Temperate |  See Temperate |
+| [Chernarus winter](https://antistasi.de/Cherno-Winter)  |  See Arctic |  See Arctic | CDF/AFRF  | See Arctic  | See Arctic  |  See Arctic |
 | [Kunduz](https://antistasi.de/Kunduz)  |  See Arid | See Arid  |  See Arid |  ANA/TKA East |  See Arid |  See Arid |
 | [Livonia](https://antistasi.de/Livonia)  | LDF/CSAT  |  See Temperate |  See Temperate | See Temperate  | See Temperate  | See Temperate  |
 | [Malden](https://antistasi.de/Malden) |  See Arid |  See Arid |  See Arid |  MDF/TKA East |  See Arid |  See Arid |
