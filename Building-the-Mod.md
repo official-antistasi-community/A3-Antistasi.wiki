@@ -21,10 +21,10 @@
         "A3A/addons/Garage",
         "A3A/addons/JeroenArsenal",
         "A3A/addons/maps"
-    ],
+        ],
 	"clientMods": [],
 	"ftpConnection": {},
-    "steamPath": "H:\\SteamLibrary" //arma 3 install steam library, arma 3 tools should be in the same folder
+        "steamPath": "H:\\SteamLibrary" //arma 3 install steam library, arma 3 tools should be in the same folder
 }
 ```
 * Run the command `Extensions: Open Extension Folder` and navigate to `ole1986.arma-dev-0.0.20 -> out -> helpers -> runArma.js -> ln 54` and add `'-debug'` to the list
