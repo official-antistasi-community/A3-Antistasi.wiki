@@ -17,9 +17,7 @@ _These commands are single liners that do various things, mostly with Antistasi'
 
 ## [✈ Mod Compatibility Setup](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Mod-Compatibility-Setup)
 
-## 🛠 Building the mission
-Using [Powershell](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Build-With-Powershell)<br/>
-Using [Antistasi Dev Deploy](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Build-With-ADD)<br/>
+## [🛠 Building the Mod](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Building-the-Mod)
 
 ## 📚 Core Code Contributions
 New (or old) devs setting up tools and extensions. [Dev Tools Starter Setup](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Dev-Tools-Starter-Setup)<br/>
