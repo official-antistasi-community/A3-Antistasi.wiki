@@ -47,6 +47,16 @@ It is recommended using the configurator to set up map-template filter for Antis
 ## Atom
 | Name & Link | Description |
 | - | - |
-| \[name\]\(link to addon\) | Dev's short description |
+| [Arma language support in Atom](https://atom.io/packages/language-arma-atom) | Syntax highlighting, auto-completions and snippets for sqf and other languages used within the Real Virtuality engine |
+| [atom-bracket-highlight package](https://atom.io/packages/atom-bracket-highlight) | Animates bracket highlighting |
+| []() | aaa |
+
+
+## Notepad++
+| Name & Link | Description |
+| - | - |
+| [Notepad++ SQF Syntax Highlighting and Auto Completion](https://github.com/Barrow/npp-sqf) | If you don't have an IDE and no clue how to work with one, this is basically the minimum requirement to work with it. |
+
+
 
 If you have any questions please get in contact with a member of the Dev-Team
