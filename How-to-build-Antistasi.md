@@ -1,4 +1,4 @@
-# How to build the Antistasi Mod (Version 2.6.0 and later
+# How to build the Antistasi Mod (Version 2.6.0 and later)
 ## Common setup
 * install Arma 3 Tools in the same steam library that Arma 3 is installed
 ## With Vs code Arma Dev Extension
