@@ -12,9 +12,6 @@ _These commands are single liners that do various things, mostly with Antistasi'
 
 ## [💱 Localisation Instructions](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Languages-and-Localisation)
 
-
-## [🏞 Porting Instructions](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Porting-Instructions)
-
 ## [✈ Mod Compatibility Setup](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Mod-Compatibility-Setup)
 
 ## [🛠 Building the Mod](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Building-the-Mod)
