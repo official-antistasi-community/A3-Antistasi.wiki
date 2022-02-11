@@ -5,7 +5,7 @@ To be honest, the standards are low and we try to keep the information in this p
 So if there still is something you don't understand, please try to educate yourself before asking.<br/>
 Thank you for your understanding.
 
-## [General Information & FAQ](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Ge<br/>neral-information)
+## [General Information & FAQ](https://github.com/official-antistasi-community/A3-Antistasi/wiki/General-information)
 Usually when you are here, you already know what Antistasi is. At least to a certain degree.
 Nevertheless, we have collected a hand full of small points in addition to the readme. Nothing special and it certainly needs an overhaul. But for now it is what it is.<br/>
 Click the subtitle to get to the page.
