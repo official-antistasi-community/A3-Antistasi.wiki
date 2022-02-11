@@ -1,3 +1,4 @@
+# How to build the Antistasi Mod (Version 2.6.0 and later
 ## Common setup
 * install Arma 3 Tools in the same steam library that Arma 3 is installed
 ## With Vs code Arma Dev Extension
@@ -63,3 +64,7 @@ arma should start with everything ready for you, (the logging alternate will ope
 * for live editing you need to create this folder structure in your arma 3 directory `x\A3A\addons`, and the create symbolic links from each folder in your repositorys `A3A\addons` folder to the one in your arma directory
 * next you need to go in your arma 3 launchers `Parameters` tab and under `All Parameters` section `Advanced` thick of the parameter `Enable File-Pathcing`, then under the section `Author` thick of the parameter `Debug Mode` (i recommend favoriting these two for ease of use later on)
 * now when you start with the build loaded under the `Mods` tab, it will start in `Dev` mode and allow for recompilation of functions on the go either by reloading the missing or by calling the function `A3A_fnc_prepFunctions`
+
+
+# How to build the Antistasi Mission (Version 2.5.3 and Earlier)
+For building instructions of the outdated mission, please go [here](https://github.com/official-antistasi-community/A3-Antistasi/wiki/How-to-build-Antistasi-(Mission))
