@@ -30,3 +30,7 @@ When we have time, which is basically never, we try to get together some additio
 The data that's currently in there will need an overhaul as we are currently converting Antistasi from a Mission to a Mod, which of course changes a lot.<br/>
 Nevertheless, feel free to check it out or even expend the knowledge. <br/>
 Click the subtitle to get to the page.
+
+## [Debug Console Commands for Devs](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Debug-Console-Commands-for-Devs)
+Next to the debug commands that mainly can be used by admins we of course have some that are more for dev-debug reason as they are partially interfeering with the gameplay or are for setting up systems and gaining data.<br/>
+These commands can be found when you click the subtitle to get to the page.
