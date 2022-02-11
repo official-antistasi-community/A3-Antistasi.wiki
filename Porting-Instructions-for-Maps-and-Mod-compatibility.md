@@ -1,3 +1,5 @@
+# Please note that this systems are to be updated in near future, as we currently are converting Antistasi from a Mission into a Mod
+
 # Map Porting
 
 ## Map selection
