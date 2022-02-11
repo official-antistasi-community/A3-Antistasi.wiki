@@ -35,7 +35,3 @@ Yes, once you are a member, you get a vote in the weekly meetings and therefor c
 ## I am no member, but I would still like to help the development.
 
 We are always happy about help, pick an issue from the page and solve it. Contact the dev team on discord or leave a message for us here, if you want to talk to us. If you contribute to the code we may also reach out to you and offer you a position in the official dev team. However, if you offer a feature that is not an issue and not discussed with us, we reserve the right to reject any PR or code, that does not fit our vision of Antistasi.
-
-## Are there any debug/console commands?
-
-Yes, you can find them [here!](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Debug-Console-Commands)
