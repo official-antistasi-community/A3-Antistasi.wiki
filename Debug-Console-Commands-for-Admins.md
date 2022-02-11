@@ -61,12 +61,6 @@ Run as local. Forces the UI bar to update.
 [] spawn A3A_fnc_statistics;
 ```
 
-### Nearest Marker
-Run as local. Prints nearest marker in a hint on screen.
-```sqf
-["Nearest Marker", format ["%1",([markersX, player] call BIS_fnc_nearestPosition)]] call A3A_fnc_customHint;
-```
-
 ### Flip Marker
 Run as local. Changes the owner of a marker. Specify the marker to change and what side to give it to.
 
@@ -77,37 +71,13 @@ Sides are: **Teamplayer**, **Invaders**, **Occupants**
 [side, markername] remoteExec ["A3A_fnc_markerChange", 2];
 ```
 
-### Display Markername
-Run as Local. Changes all markernames to their variable names.
-```sqf
-{
-   _mrk = format ["Dum%1", _x];
-   _mrk setMarkerTextLocal _x;
-} forEach (outposts + seaports + airportsX + resourcesX + factories);
-```
-
 ### City Support
 Run as local. Change the support values of the closest city to you. Values can be negative, both gov and reb must be set to a number.
 ```sqf
 [gov, reb, getPos player] remoteExec ["A3A_fnc_citySupportChange", 2];
 ```
 
-### Start an attack
-Run as server. Will start the process of selecting a target for an attack and attacking it for the given side (side can be Invaders or Occupants).
-This might result in the other side counterattack and take something or four smaller attacks instead of one big attack mission.
-```sqf
-[side] spawn A3A_fnc_rebelAttack;
-```
-
 ## Advanced Commands
-### Spawn loot box
-Run as local. Spawns a loaded, loading enabled, loot box the same way they spawn in outposts.
-```sqf
-_boxX = NATOAmmoBox createVehicle getPos Player;
-[_boxX] spawn A3A_fnc_fillLootCrate;
-_boxX call A3A_fnc_logistics_addLoadAction;
-```
-
 ### Remove item from arsenal
 Run as server. Removes the item, specified by classname, from the arsenal.
 ```sqf
@@ -133,52 +103,6 @@ Run as server. Adds all initialRebelEquipment again, for cases as mission starte
 { [_x] call A3A_fnc_unlockEquipment } forEach initialRebelEquipment
 ```
 
-### Group Cleaner
-Run as server. Changes the interval of the group cleaner function.
-```sqf
-debug_cleanGroupDelay = 60;
-```
-
-### Force spawn Missions
-Run local. Spawns a Mission if allowed by current conditions.
-Marker/Locations is a String, its case-sensitive, use Markertext command or CitiesX to find Names.
-
-Missions:
-
-**A3A_fnc_LOG_Ammo Ammotruck** Outposts,
-
-**A3A_fnc_LOG_Salvage** Seaports,
-
-**A3A_fnc_LOG_Supplies** CitiesX,
-
-**A3A_fnc_AS_Official** Airports,
-
-**A3A_fnc_AS_Traitor** Towns,
-
-**A3A_fnc_CON_Outpost** Outpost/Control Markers,
-
-**A3A_fnc_DES_Vehicle** Airports,
-
-**A3A_fnc_RES_Prisoners** Outposts,
-
-**A3A_fnc_RES_Refugees** CitiesX,
-
-```sqf
-[["Marker/Locations"],"Mission"] remoteExec ["A3A_fnc_scheduler",2]
-```
-
-### JNL Position Grabber
-Run as client. Finds the location on the model you are looking at, we use it for JNL hardpoint positions.
-```sqf
-_ins = lineIntersectsSurfaces [ 
-  AGLToASL positionCameraToWorld [0,0,0], 
-  AGLToASL positionCameraToWorld [0,0,1000], 
-  player,objNull,true,1,"VIEW","NONE" 
- ]; modelAttachPos = cursorObject worldToModel (ASLtoAGL ((_ins select 0) select 0)); glueModel = cursorObject; modelAttachPos;
- 
-[gettext (configfile >> "CfgVehicles" >> (typeOf glueModel)  >> "model"), [[0, modelAttachPos, []]]];
-```
-
 ### Other Useful Commands
 
 ### Repair Buildings
@@ -197,6 +121,7 @@ Run as local, will revive you and remove any damage.
 player setDamage 0;
 player setVariable ["incapacitated",false,true];
 ```
+
 ### Vanilla Stamina reset
 run as local, will reset your Stamina
 ```sqf
@@ -215,4 +140,3 @@ run as local allows you to go Undercover if you were reported. Will not allow yo
 ```sqf
 player setVariable ["compromised", 0, true];
 ```
-
