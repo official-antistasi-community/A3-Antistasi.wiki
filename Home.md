@@ -22,6 +22,7 @@ Contains:
 - Antistasi Porting Instructions
 - Technical Standards for Core Code Contributions
 - Function & Folder Library
+- Debug Console Commands for Devs
 
 ## Support the Antistasi Dev Team
 Even though it's not widely communicated, the Antistasi Dev Team also has some costs.
