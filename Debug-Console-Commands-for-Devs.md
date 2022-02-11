@@ -1,0 +1,108 @@
+## Following is an unsorted collection of debug console commands that usually are not or should not be used by admins and players on live servers.
+
+### Nearest Marker
+Run as local. Prints nearest marker in a hint on screen.
+```sqf
+["Nearest Marker", format ["%1",([markersX, player] call BIS_fnc_nearestPosition)]] call A3A_fnc_customHint;
+```
+
+### Display Markername
+Run as Local. Changes all markernames to their variable names.
+```sqf
+{
+   _mrk = format ["Dum%1", _x];
+   _mrk setMarkerTextLocal _x;
+} forEach (outposts + seaports + airportsX + resourcesX + factories);
+```
+
+### Start an attack
+Run as server. Will start the process of selecting a target for an attack and attacking it for the given side (side can be Invaders or Occupants).
+This might result in the other side counterattack and take something or four smaller attacks instead of one big attack mission.
+```sqf
+[side] spawn A3A_fnc_rebelAttack;
+```
+
+### Spawn loot box
+Run as local. Spawns a loaded, loading enabled, loot box the same way they spawn in outposts.
+```sqf
+_boxX = NATOAmmoBox createVehicle getPos Player;
+[_boxX] spawn A3A_fnc_fillLootCrate;
+_boxX call A3A_fnc_logistics_addLoadAction;
+```
+
+### JNL Position Grabber
+Run as client. Finds the location on the model you are looking at, we use it for JNL hardpoint positions.
+```sqf
+_ins = lineIntersectsSurfaces [ 
+  AGLToASL positionCameraToWorld [0,0,0], 
+  AGLToASL positionCameraToWorld [0,0,1000], 
+  player,objNull,true,1,"VIEW","NONE" 
+ ]; modelAttachPos = cursorObject worldToModel (ASLtoAGL ((_ins select 0) select 0)); glueModel = cursorObject; modelAttachPos;
+ 
+[gettext (configfile >> "CfgVehicles" >> (typeOf glueModel)  >> "model"), [[0, modelAttachPos, []]]];
+```
+
+### Force spawn Missions
+Run local. Spawns a Mission if allowed by current conditions.
+Marker/Locations is a String, its case-sensitive, use Markertext command or CitiesX to find Names.
+
+Missions:
+
+**A3A_fnc_LOG_Ammo Ammotruck** Outposts,
+
+**A3A_fnc_LOG_Salvage** Seaports,
+
+**A3A_fnc_LOG_Supplies** CitiesX,
+
+**A3A_fnc_AS_Official** Airports,
+
+**A3A_fnc_AS_Traitor** Towns,
+
+**A3A_fnc_CON_Outpost** Outpost/Control Markers,
+
+**A3A_fnc_DES_Vehicle** Airports,
+
+**A3A_fnc_RES_Prisoners** Outposts,
+
+**A3A_fnc_RES_Refugees** CitiesX,
+
+```sqf
+[["Marker/Locations"],"Mission"] remoteExec ["A3A_fnc_scheduler",2]
+```
+
+### Group Cleaner
+Run as server. Changes the interval of the group cleaner function.
+```sqf
+debug_cleanGroupDelay = 60;
+```
+
+### City Data Extraction
+A script that will return the Name, Civilian Count, type, position, and Size (x,y) in that order.
+
+Usage: Copy & paste into A3 Debug console, run as local exec.
+
+```sqf
+_outputData = [];
+"(getText (_x >> ""type"") in [""NameCityCapital"", ""NameCity"", ""NameVillage"", ""CityCenter""]) &&
+!(getText (_x >> ""Name"") isEqualTo """") &&
+!((configName _x) in [""Lakatoro01"", ""Galili01"",""Sosovu01"", ""Ipota01"", ""Malden_C_Airport"", ""FobNauzad"", ""FobObeh"", ""22"", ""23"", ""toipela"", ""hirvela"", ""Kuusela"", ""Niemela""])"
+configClasses (configfile >> "CfgWorlds" >> worldName >> "Names") apply {
+
+	_nameX = configName _x;
+	_sizeX = getNumber (_x >> "radiusA");
+	_sizeY = getNumber (_x >> "radiusB");
+	_size = [_sizeY, _sizeX] select (_sizeX > _sizeY);
+	_pos = getArray (_x >> "position");
+	_size = [_size, 400] select (_size < 400);	
+	_type = getText (_x >> "type");
+
+	_numCiv = if (!isNull server) then {server getVariable _namex};
+	if (isNil "_numCiv" || {!(_numCiv isEqualType 0)}) then
+	{
+		_numCiv = (count (nearestObjects [_pos, ["house"], _size]));
+	};
+
+	_outputData pushBack [_namex, _numCiv, _type, _pos, _sizeX, _sizeY];
+};
+_outputData 
+```
