@@ -1,27 +1,26 @@
-# Welcome to the Antistasi wiki!
+# Welcome to the Antistasi Wiki!
 
-This wiki will contain the needed information for everyone of you. If you work on
-the code or just enjoying the mission, here you find the answer for most question
-you have.
-**This wiki is currently work in progress and will most likely not contain all informations you look for**
+**This wiki is currently work in progress and will most likely not contain all informations you look for.**
 
-## [▶ Debug Console Commands](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Debug-Console-Commands)
-_These commands are single liners that do various things, mostly with Antistasi's functions._
+As we are moving forwards at a decent pace and get more and more people interested into Antistasi, we have decided to split the Wiki into two parts.<br/>
+One part for Players and Admins that is centered around answering general questions, debug command and such and one part for Devs that's way more in depths, technical and certainly has expectations at the people reading it.
 
-## [📕 FAQ and General information](https://github.com/official-antistasi-community/A3-Antistasi/wiki/General-information)
+If you feel that information is missing or you would like to contribute information to it, please join our [Discord](https://discord.com/invite/TYDwCRKnKX) and contact `Bob Murphy` or `FrostB IE8`.
+Thank you in advance and we hope the Wiki helps you out.
 
-## [💱 Localisation Instructions](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Languages-and-Localisation)
+## [1. Antistasi Wiki for Players and Admins](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Antistasi-Wiki-for-Players-and-Admins)
+Contains:
+- General Information & FAQ
+- The History of Antistasi
+- Faction and Template Overview
+- Debug Console Commands for Players and Admins
 
-## [✈ Mod Compatibility Setup](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Mod-Compatibility-Setup)
+## [2. Antistasi Wiki for Devs](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Antistasi-Wiki-for-Devs)
+Contains:
+- Dev Tools Starter Setup
+- How to build Antistasi
+- Antistasi Porting Instructions
+- Technical Standards for Core Code Contributions
+- Function & Folder Library
 
-## [🛠 Building the Mod](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Building-the-Mod)
 
-## 📚 Core Code Contributions
-New (or old) devs setting up tools and extensions. [Dev Tools Starter Setup](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Dev-Tools-Starter-Setup)<br/>
-Contributing new file or updating old ones, please follow the [Standardised Header](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Standardised-Header) format.<br/>
-Some documented functions are provided in [A3-Antistasi Function library](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Folder_A3-Antistasi)<br/>
-Getting started [Reviewing Pull Requests](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Reviewing-Pull-Requests)<br/>
-
-## 〰 Other things not directly related to any of the above:
-
-[Random dev scripts](https://github.com/official-antistasi-community/A3-Antistasi/wiki/random-dev-scripts)<br/>
