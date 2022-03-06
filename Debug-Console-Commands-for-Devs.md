@@ -106,3 +106,10 @@ configClasses (configfile >> "CfgWorlds" >> worldName >> "Names") apply {
 };
 _outputData 
 ```
+
+### Get antenna location
+```sqf
+private _antennatypes = ["Land_TTowerBig_1_F", "Land_TTowerBig_2_F", "Land_Communication_F",
+"Land_Vysilac_FM","Land_A_TVTower_base","Land_Telek1", "Land_vn_tower_signal_01"];
+(nearestObjects [[worldSize /2, worldSize/2], _antennatypes, worldsize]) apply {getPos _x};
+```
