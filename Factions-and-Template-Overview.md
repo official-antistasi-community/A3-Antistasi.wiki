@@ -27,6 +27,6 @@ $ = Placeholder that will be replaced in the future
 | [Malden](https://antistasi.de/Malden) |  See Arid |  See Arid |  See Arid |  MDF/TKA East |  See Arid |  See Arid |
 | [Sahrani](https://antistasi.de/Sahrani)  |  See Arid | See Arid  |  See Arid |  See Arid |  See Arid | See Arid  |
 | [Takistan](https://antistasi.de/Takistan)  |  See Arid | See Arid  | See Arid  | See Arid  |  See Arid |  See Arid |
-| [Tanoa](https://antistasi.de/Tanoa)  | NATO/CSAT  | See Tropical  | See Tropical  | HIDF/CW SOV  |  See Tropical |  See Tropical |
+| [Tanoa](https://antistasi.de/Tanoa)  | See Tropical  | See Tropical  | See Tropical  | HIDF/CW SOV  |  See Tropical |  See Tropical |
 | [Tembelan Island](https://antistasi.de/Tembelan)  | See Temperate  |  See Temperate | See Temperate  | See Temperate  |  See Temperate |  See Temperate |
 | [Virolahti](https://antistasi.de/Virolahti)  | See Temperate  |  See Temperate |  See Temperate |  See Temperate |  See Temperate | See Temperate  |
