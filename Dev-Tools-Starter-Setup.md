@@ -21,7 +21,7 @@ Do not use the following to join servers with Battleye enabled!
 
 # Code Editor Extensions
 
-## Visual Studio Code
+## [Visual Studio Code](https://code.visualstudio.com/download)
 | Name & Link | Description |
 | - | - |
 | [SQF Language](https://marketplace.visualstudio.com/items?itemName=Armitxes.sqf) | Provides language for SQF extensions and highlighting. |
