@@ -23,14 +23,15 @@ Remember to verify the nodes by loading a cargo of both node size 1 and 2 in the
 
 Finally, you need to add in the seats occupied by each node, to do this:
 1) start the game with the newly added "logistics_vehicleHardpoints" entry
-2) load the vehicle full of size 1 cargo (Example: "Box_NATO_Wps_F")
+2) load the vehicle full of size 1 cargo (Example: "Box_IND_Wps_F")
 ```sqf
 //spawns crate and adds load action to it
-private _object = "Box_NATO_Wps_F" createVehicle getPos player;
+private _object = "Box_IND_Wps_F" createVehicle getPos player;
 [_object] call A3A_fnc_logistics_addLoadAction;
 ```
 3) while looking at the vehicle run this command in debug console.
     `vic = cursorObject;`
+
 4) then run this command
     `moveOut player; player moveInCargo [vic, 0]`
 
