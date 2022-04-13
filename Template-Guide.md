@@ -2,7 +2,7 @@ The Templates are lists filled with vehicle classes, items and equipment for loa
 
 This guide will try to explain you how to work with them and properly fill them.
 ## AI Templates
-[AI Faction Example Template](https://github.com/official-antistasi-community/A3-Antistasi/blob/4c2ecf83c625d8050cd899b655c9f1fff9346ad2/A3-Antistasi/Templates/NewTemplates/%23Examples/FactionExample.sqf)
+[AI Faction Example Template](https://github.com/official-antistasi-community/A3-Antistasi/blob/2.5.3/A3-Antistasi/Templates/NewTemplates/%23Examples/FactionExample.sqf)
 
 ## Side Informations
 
@@ -14,7 +14,7 @@ This guide will try to explain you how to work with them and properly fill them.
 
 **FlagTexture:** File path to a picture, can be found with commands like [Flagtexture](https://community.bistudio.com/wiki/flagTexture), at best stick to the Flagtexture that Flag used.
 
-**FlagMarkerType:** Can be found in CFGMarkers and in the editor, used on factions airbases.
+**FlagMarkerType:** Can be found in CFGMarkers and in the editor, used on factions airbases/Support Corridor.
 
 ## Crates
 
@@ -40,6 +40,8 @@ Keep in mind that if you use a different crate model you need to add nodes for i
 
 **vehiclesTrucks:** Trucks, these should have a good amount of seats.
 
+**vehiclesCargoTrucks** Usually Trucks, their reason to exist is to provide Players with a Vehicle that can load Crates at Outposts etc. these need to have Logistic Nodes.
+
 **vehiclesAmmoTrucks:** An ammotruck.
 
 **vehiclesRepairTrucks:** A repairtruck.
@@ -64,7 +66,7 @@ Keep in mind that if you use a different crate model you need to add nodes for i
 
 **vehiclesPlanesAA:** a plane used against airvehicles, should be able to shoot down air vehicles.
 
-**vehiclesPlanesTransport:** a plane used for paradropping, can be left empty if there is nothing suitable.
+**vehiclesPlanesTransport:** a plane used for paradropping, can be left empty if there is nothing suitable, Helicopters will be used instead.
 
 **vehiclesHelisLight:** a light patrol helicopter, at best unarmed, spawns on helipads at outposts/airbases.
 
@@ -86,4 +88,18 @@ Keep in mind that if you use a different crate model you need to add nodes for i
 
 **vehiclesPolice:** a police car, used by police, should be able to carry troops.
 
-//Todo finish this, add Loadout Guide
+**staticMGs:** MGs on Towers in Outposts, Seaports and Airbases.
+
+**staticAT:** used in AT Roadblocks, pretty rare.
+
+**staticAA:** used on specific buildings in Airbases and Outposts.
+
+**staticMortars:** used in Mortar support and as defensive weapons on Airbases.
+
+**mortarMagazineHE:** Magazines for the Mortar
+
+**mortarMagazineSmoke:** Magazines for the Mortar
+
+**minefieldAT:** used in Ai Minefields, needs CFGVehicles variant of the Mine.
+
+**minefieldAPERS:** used in Ai Minefields, needs CFGVehicles variant of the Mine.
