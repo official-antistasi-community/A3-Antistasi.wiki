@@ -21,7 +21,7 @@ This guide will try to explain you how to work with them and properly fill them.
 **ammobox:** can be any kind of ammocrate, These are used at outposts, airbases, seaports and contain loot.
 Inventory size doesen't matter on these, most have maximumLoad = 4000;
 
-**SurrenderCrate:** can be any kind of ammocrate, These as spawn when units of that faction surrender and are used as buyable lootcrates.
+**SurrenderCrate:** can be any kind of ammocrate, These will spawn when units of that faction surrender and are used as buyable lootcrates.
 Inventory size does matter on these, most have maximumLoad = 2000;.
 
 **equipmentBox:** can be any kind of ammocrate, These are used in the salvage supplies mission.
