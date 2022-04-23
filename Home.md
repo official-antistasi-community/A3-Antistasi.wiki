@@ -26,7 +26,7 @@ Contains:
 
 ## Support the Antistasi Dev Team
 Even though it's not widely communicated, the Antistasi Dev Team also has some costs.
-Currently they are relatively low (~100€ per year) and paid out of the own pocket of the Dev Lead.<br/>
+Currently they are relatively low (~100€ per year) and paid out of the own pockets of the Devs.<br/>
 Nevertheless they could increase in the future - Especially with Bohemia having announced their new Enfusion Engine.<br/>
 For that purpose we have set up our ko-fi page on which you can support us and help us create a financial safety net to cover future expenses.<br/>
 Of course no donation is needed at that point but every donation is very much appreciated.<br/>
