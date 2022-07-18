@@ -17,16 +17,16 @@ $ = Placeholder that will be replaced in the future
 ## Map Specific Overview
 | Map \ Modset  | Vanilla  | VN  | [RHS](https://antistasi.de/RHS)  | [3CB Factions](https://antistasi.de/3CB-Factions)  |  [3CB BAF](https://antistasi.de/3CB-BAF) |  [3CB BAF and Factions](https://antistasi.de/3CB-BAF-and-Factions)  |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| [Altis](https://antistasi.de/Altis)  | AAF/CSAT  | See Arid  | See Arid  |  AAF/TKA East |  See Arid |  See Arid |
-| [Anizay](https://antistasi.de/Anizay)  | See Arid  | See Arid  | See Arid  |  See Arid |  See Arid |  See Arid |
+| [Altis](https://antistasi.de/Altis)  | AAF/CSAT  | See Arid  | See Arid  |  AAF/ADA |  See Arid |  BAF/ADA |
+| [Anizay](https://antistasi.de/Anizay)  | See Arid  | See Arid  | See Arid  |  ANA/KRG |  See Arid |  BAF/KRG |
 | [Cam Lao Nam](https://antistasi.de/CamLaoNam)  | See Tropical  | See Tropical  | See Tropical  |  See Tropical | See Tropical  | See Tropical  |
 | [Chernarus summer](https://antistasi.de/Cherno-Summer)  | See Temperate  | See Temperate  |  CDF/AFRF | See Temperate  |  See Temperate |  See Temperate |
 | [Chernarus winter](https://antistasi.de/Cherno-Winter)  |  See Arctic |  See Arctic | CDF/AFRF  | See Arctic  | See Arctic  |  See Arctic |
 | [Kunduz](https://antistasi.de/Kunduz)  |  See Arid | See Arid  |  See Arid |  ANA/TKA East |  See Arid |  See Arid |
-| [Livonia](https://antistasi.de/Livonia)  | LDF/CSAT  |  See Temperate |  See Temperate | See Temperate  | See Temperate  | See Temperate  |
-| [Malden](https://antistasi.de/Malden) |  See Arid |  See Arid |  See Arid |  MDF/TKA East |  See Arid |  See Arid |
-| [Sahrani](https://antistasi.de/Sahrani)  |  See Arid | See Arid  |  See Arid |  See Arid |  See Arid | See Arid  |
+| [Livonia](https://antistasi.de/Livonia)  | LDF/CSAT  |  See Temperate |  LDF/AFRF | See Temperate  | See Temperate  | See Temperate  |
+| [Malden](https://antistasi.de/Malden) |  See Arid |  See Arid |  See Arid |  MDF/ANA |  See Arid |  BAF/ANA |
+| [Sahrani](https://antistasi.de/Sahrani)  |  See Arid | See Arid  |  See Arid |  KRG/HIDF |  See Arid | BAF/HIDF  |
 | [Takistan](https://antistasi.de/Takistan)  |  See Arid | See Arid  | See Arid  | See Arid  |  See Arid |  See Arid |
 | [Tanoa](https://antistasi.de/Tanoa)  | See Tropical  | See Tropical  | See Tropical  | HIDF/CW SOV  |  See Tropical |  See Tropical |
-| [Tembelan Island](https://antistasi.de/Tembelan)  | See Temperate  |  See Temperate | See Temperate  | See Temperate  |  See Temperate |  See Temperate |
-| [Virolahti](https://antistasi.de/Virolahti)  | See Temperate  |  See Temperate |  See Temperate |  See Temperate |  See Temperate | See Temperate  |
+| [Tembelan Island](https://antistasi.de/Tembelan)  | See Temperate  |  See Temperate | See Temperate  | MDF/AFRF |  See Temperate |  See Temperate |
+| [Virolahti](https://antistasi.de/Virolahti)  | See Temperate  |  See Temperate |  See Temperate |  LDF/HIDF |  See Temperate | BAF/HIDF |
