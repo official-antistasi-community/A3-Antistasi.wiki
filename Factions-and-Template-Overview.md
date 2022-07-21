@@ -23,7 +23,7 @@ $ = Placeholder that will be replaced in the future
 | [Chernarus summer](https://antistasi.de/Cherno-Summer)  | See Temperate  | See Temperate  |  CDF/AFRF | See Temperate  |  See Temperate |  See Temperate |
 | [Chernarus winter](https://antistasi.de/Cherno-Winter)  |  See Arctic |  See Arctic | CDF/AFRF  | See Arctic  | See Arctic  |  See Arctic |
 | [Kunduz](https://antistasi.de/Kunduz)  |  See Arid | See Arid  |  See Arid |  ANA/TKA East |  See Arid |  See Arid |
-| [Livonia](https://antistasi.de/Livonia)  | LDF/CSAT  |  See Temperate |  LDF/AFRF | See Temperate  | See Temperate  | See Temperate  |
+| [Livonia](https://antistasi.de/Livonia)  | LDF/CSAT  |  See Temperate |  See Temperate | LDF/AFRF  | See Temperate  | See Temperate  |
 | [Malden](https://antistasi.de/Malden) |  See Arid |  See Arid |  See Arid |  MDF/ANA |  See Arid |  BAF/ANA |
 | [Sahrani](https://antistasi.de/Sahrani)  |  See Arid | See Arid  |  See Arid |  KRG/HIDF |  See Arid | BAF/HIDF  |
 | [Takistan](https://antistasi.de/Takistan)  |  See Arid | See Arid  | See Arid  | See Arid  |  See Arid |  See Arid |
