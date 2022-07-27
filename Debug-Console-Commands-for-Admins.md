@@ -72,9 +72,9 @@ Sides are: **Teamplayer**, **Invaders**, **Occupants**
 ```
 
 ### City Support
-Run as local. Change the support values of the closest city to you. Values can be negative, both gov and reb must be set to a number.
+Run as local. Change the support values of the closest city to you. Values can be negative, both gov and reb must be set to a number from 100 to -100.
 ```sqf
-[gov, reb, getPos player] remoteExec ["A3A_fnc_citySupportChange", 2];
+[gov, reb, getPos player, false] remoteExec ["A3A_fnc_citySupportChange", 2];
 ```
 
 ## Advanced Commands
