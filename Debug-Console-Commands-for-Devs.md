@@ -113,3 +113,27 @@ private _antennatypes = ["Land_TTowerBig_1_F", "Land_TTowerBig_2_F", "Land_Commu
 "Land_Vysilac_FM","Land_A_TVTower_base","Land_Telek1", "Land_vn_tower_signal_01"];
 (nearestObjects [[worldSize /2, worldSize/2], _antennatypes, worldsize]) apply {getPos _x};
 ```
+
+### Show antenna connections
+Visualizes which city/village is influenced by which antenna on the map like visible below. 
+
+```sqf
+private _fnc_drawLineMarker = {
+    params ["_pos1", "_pos2", "_name"];
+    private _mid = _pos1 vectorAdd _pos2 vectorMultiply 0.5;
+    deleteMarkerLocal _name;
+    private _lineMarker = createMarkerLocal [_name, _mid];
+    _lineMarker setMarkerShapeLocal "RECTANGLE";
+    _lineMarker setMarkerBrushLocal "SOLID";
+    _lineMarker setMarkerColorLocal "ColorBlack";
+    _lineMarker setMarkerDirLocal (_pos1 getDir _pos2);
+    _lineMarker setMarkerSizeLocal [25, _mid distance2d _pos1];
+};
+
+{
+    private _nearTower = [antennas+antennasDead, markerPos _x] call BIS_fnc_nearestPosition;
+    [markerPos _x, getPosATL _nearTower, "CtoR_"+_x] call _fnc_drawLineMarker;
+} forEach citiesX;
+```
+
+![image](https://user-images.githubusercontent.com/50651578/190863144-68a7f8da-6035-4e89-b7ce-0dc5907faaeb.png)
