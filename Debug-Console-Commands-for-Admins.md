@@ -32,13 +32,17 @@ Both run as local. First one adds yourself, second adds the person you are looki
 membersX pushBackUnique (getPlayerUID player); publicVariable "membersX";
 call A3A_fnc_memberAdd;
 ```
-
+```sqf
+membersX pushBackUnique (getPlayerUID cursorTarget); publicVariable "membersX";
+call A3A_fnc_memberAdd;
+```
 ### Force commander eligibility
 Both run as local. First sets yourself eligible, second sets the person you are looking at.
 ```sqf
 player setVariable ["eligible",true,true];
 cursorTarget setVariable ["eligible",true,true];
 ```
+
 
 ### Resources and money
 Both run as local. First adds x to your personal money, Second adds HR and Money to the faction. Replace x, HR, Money with the value you want to add. Negative numbers will subtract.
