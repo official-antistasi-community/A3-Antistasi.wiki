@@ -25,7 +25,9 @@ This might result in the other side counterattack and take something or four sma
 ### Spawn loot box
 Run as local. Spawns a loaded, loading enabled, loot box the same way they spawn in outposts.
 ```sqf
-_boxX = NATOAmmoBox createVehicle getPos Player;
+// Select these factions: A3A_faction_occ, A3A_faction_inv, A3A_faction_reb, A3A_faction_civ
+private _faction = A3A_faction_occ;
+private _boxX = (_faction get "ammobox")createVehicle getPos Player;
 [_boxX] spawn A3A_fnc_fillLootCrate;
 _boxX call A3A_fnc_logistics_addLoadAction;
 ```
