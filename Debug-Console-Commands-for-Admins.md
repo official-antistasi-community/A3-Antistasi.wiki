@@ -45,10 +45,13 @@ cursorTarget setVariable ["eligible",true,true];
 
 
 ### Resources and money
-Both run as local. First adds x to your personal money, Second adds HR and Money to the faction. Replace x, HR, Money with the value you want to add. Negative numbers will subtract.
+Both run as local. First adds x to your personal money, Second adds HR and Money to the faction.
+Replace x, HR, Money with the value you want to add. Negative numbers will subtract.
 ```sqf
 [x] call A3A_fnc_resourcesPlayer;
-//HR Money
+```
+```sqf
+//[HR,Money]
 [0,0] remoteExec ["A3A_fnc_resourcesFIA",2];
 ```
 
