@@ -43,13 +43,6 @@ reveal: Amount of info to reveal to rebels, 0 low, 1 high.
 delay: Optional, setup delay time in seconds, otherwise will calculate based on war tier.
 ```
 
-### View or adjust enemy resources (3.0.0)
-Run as server. Defence resources have a maximum of `10*A3A_balanceResourceRate` (depends on player count, aggro, war tier, difficulty), and cannot be used when below zero. Attacks will be launched if attack resources are above zero.
-```sqf
-A3A_resourcesAttackInv = A3A_resourcesAttackInv + 500;
-[A3A_resourcesDefenceOcc, A3A_resourcesDefenceInv, A3A_resourcesAttackOcc, A3A_resourcesAttackInv]
-```
-
 ### Spawn loot box
 Run as local. Spawns a loaded, loading enabled, loot box the same way they spawn in outposts.
 ```sqf
