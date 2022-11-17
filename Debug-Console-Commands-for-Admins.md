@@ -62,6 +62,19 @@ Side must be **Occupants** or **Invaders**.
 [side, aggroAmount, aggroTime] remoteExec ["A3A_fnc_addAggression",2];
 ```
 
+### View and adjust enemy resources (3.0.0)
+Run as server. Defence resources have a maximum of `10*A3A_balanceResourceRate` (depends on player count, aggro, war tier, difficulty), and cannot be used when below zero. Attacks will be launched if attack resources are above zero.
+
+View all enemy resource counts:
+```sqf
+[A3A_resourcesDefenceOcc, A3A_resourcesDefenceInv, A3A_resourcesAttackOcc, A3A_resourcesAttackInv];
+```
+
+Add 500 to invader attack resources:
+```sqf
+A3A_resourcesAttackInv = A3A_resourcesAttackInv + 500;
+```
+
 ### Force update UI
 Run as local. Forces the UI bar to update.
 ```sqf
@@ -103,11 +116,21 @@ For Example: **UnlockedHandguns**
 ```
 
 ### Add initialRebelEquipment
-Run as server. Adds all initialRebelEquipment again, for cases as mission started without ace, to add missing items.
+Run as server. Adds all initialRebelEquipment again, for cases where mission started without ace, to add missing items.
 
 **Not recommended to be used after switching between modsets.**
 ```sqf
 { [_x] call A3A_fnc_unlockEquipment } forEach initialRebelEquipment
+```
+
+### Add initialRebelEquipment (3.0.0)
+Run as server. Adds all unlimited initialRebelEquipment again, for cases where mission started without ace, to add missing items.
+
+**Not recommended to be used after switching between modsets.**
+```sqf
+{
+    if (_x isEqualType "") then { _x call A3A_fnc_unlockEquipment };
+} foreach (A3A_faction_reb get "initialRebelEquipment");
 ```
 
 ### Other Useful Commands
