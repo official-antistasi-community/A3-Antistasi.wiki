@@ -21,6 +21,34 @@ This might result in the other side counterattack and take something or four sma
 ```sqf
 [side] spawn A3A_fnc_rebelAttack;
 ```
+### Start an attack (3.0.0)
+Run as server. Will start the process of selecting a target for an attack and attacking it for the given side (side can be Invaders or Occupants). Possible attacks include major (waved) attacks, HQ attacks (if the rebel HQ has been detected), punishments and supply convoys.
+```sqf
+[side] spawn A3A_fnc_chooseAttack;
+```
+
+### Create a support (3.0.0)
+Run as server. Create support (or change target of idle support) of a specified type.
+```sqf
+[type, side, caller, maxSpend, target, targPos, reveal, delay] spawn A3A_fnc_createSupport;
+```
+```
+type: The type of support to send (eg. "QRFLAND", "MORTAR", "CAS", see initSupports).
+side: The side of the support (Occupants, Invaders).
+caller: Resource pool to use ("attack", "defence").
+maxSpend: Maximum resources to spend, mostly used for sizing QRFs. For a full size QRF use 1000.
+target: The target object of the support. objNull is valid for AREA. false creates with no target (for TARGET).
+targPos: Target position of the support (eg. getPosATL player).
+reveal: Amount of info to reveal to rebels, 0 low, 1 high.
+delay: Optional, setup delay time in seconds, otherwise will calculate based on war tier.
+```
+
+### View or adjust enemy resources (3.0.0)
+Run as server. Defence resources have a maximum of `10*A3A_balanceResourceRate` (depends on player count, aggro, war tier, difficulty), and cannot be used when below zero. Attacks will be launched if attack resources are above zero.
+```sqf
+A3A_resourcesAttackInv = A3A_resourcesAttackInv + 500;
+[A3A_resourcesDefenceOcc, A3A_resourcesDefenceInv, A3A_resourcesAttackOcc, A3A_resourcesAttackInv]
+```
 
 ### Spawn loot box
 Run as local. Spawns a loaded, loading enabled, loot box the same way they spawn in outposts.
