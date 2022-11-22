@@ -176,42 +176,92 @@ class A3_soft_f_Offroad_01_Offroad_01_unarmed_F : TRIPLES(ADDON,Nodes,Base)
 
 # Adding a cargo type
 
-To add a cargo type you need to add an entry to logistics_attachmentOffset, this array consists of elements like this
-[Model, Offset from hardpoint, Rotation, Size, Recoil (only for weapons)]
+Cargo are defined as part of the class `A3A_Logistics_Cargo` as a class named after the model name or classname (note model have `.` replaced with an underscore `_`)
+
+### **General**
+#### **Node dimensions**
+A node is considered 1,2m wide and 0,8m long, height is typically not considered but most vehicles are presumed to have 2m clearance
+
+* W1,2m x L0,8m x H2m
+
+#### **Where to put the cargo data**
+* ConfigFile >> A3A >> A3A_Logistics_Cargo
+* MissionConfigFile >> A3A >> A3A_Logistics_Cargo
+* ConfigFile >> CfgVehicles >> Cargo class >> A3A_Logistics_Cargo
+  * Note that the data stored in `CfgVehicles` should be directly in A3A_Logistics_Cargo and ***not*** in a subclass like the others.
 
 
-Model: the model same as with vehicles, you can alternatively get this by using classname and this function "_classNameToModel"
-* Example: `"Box_NATO_AmmoVeh_F" call _classNameToModel`
+### **Class properties**
 
+#### **Offset**:
+This is the relative offset to the bottom of the cargo you want to load. for the most part its just a bit positive on the Z-axis.
+* Example: {0,0,0.85}
 
-Offset: This is the relative offset to the bottom of the cargo you want to load. for the most part its just a bit positive on the Z-axis.
-* Example: [0,0,0.85]
+But some vehicles have there center off from cargo plane center, here you'd need to adjust the X-axis as well
+* Example: {-0.1,0,0.85}
 
+#### **Rotation**:
+This is model relative rotation between the vehicle and the cargo, simple trial and error works fine here
+* Example: {1,0,0}
 
-But some vehicles have there center off from cargo plane center, here youd need to adjust the X-axis as well
-* Example: [-0.1,0,0.85]
+#### **Size**:
+How many vehicle hardpoints this cargo needs, usually sorted into visual size of how big it is from small (1 node), medium (2) to large (6), you can go beyond this as you see fit.
 
-
-Rotation: This is model relative rotation between the vehicle and the cargo, simple trial and error works fine here
-* Example: [1,0,0]
-
-
-Size: how many vehicle hardpoints this cargo needs, usually sorted into visual size of how big it is from small (1 node), medium (2) to large (6), you can go beyond this as you see fit.
+For more precis definitions you should consider the node dimensions. This would make a cargo of `W0,8 x L1` a size 2, but if its rotated it could be considered a size 1.
 * Example: 2
 
-
-Recoil: This is only needed when the new cargo is a weapon (static) and defines how hard the weapon should affect the vehicle. (leave empty for non-weapon cargo)
+#### **Recoil**:
+This is only needed when the new cargo is a weapon (static) and defines how hard the weapon should affect the vehicle.
 * Example: 500
 
+### Example
+```cpp
+class A3_static_f_Mortar_01_Mortar_01_F : TRIPLES(ADDON,Cargo,Base)
+{
+    offset[] = {-0.1,-0.5,0.74};
+    rotation[] = {0,1,0};
+    size = 2;
+    recoil = 2000;
+    isWeapon = 1;
+    blackList[] = {"\A3\boat_f_gamma\Boat_Civil_01\Boat_Civil_01_F","\A3\boat_f\Boat_Transport_01\Boat_Transport_01_F.p3d","\A3\Boat_F_Exp\Boat_Transport_02\Boat_Transport_02_F.p3d"};
+};
+```
 
-so the resulting example array would look like this:
-`["Box_NATO_AmmoVeh_F" call _classNameToModel, [0,0,0.85], [1,0,0], 2]` (the recoil was left out as this is a crate and not a weapon)
-`["Box_NATO_AmmoVeh_F" call _classNameToModel, [0,0,0.85], [1,0,0], 2, 500]` (if left in, works fine too)
+### **Getting the data**
+Function: A3A_Logistics_fnc_generateCargoOffset
+Params:
+- Vehicle: A vehicle capable of carrying the cargo (with nodes defined)
+- Cargo: The object you wish to define as a cargo
+- Adjustments
+  - Offset: The offset from the node center
+  - Rotation: The rotation the cargo is loaded with
+  - Size: How many nodes this cargo requires
+  - isWeapon: if the cargo is a static weapon
+  - Recoil: The amount of recoil to apply to the vehicle when the weapon is fired
+- Model based: True to generate the data with the model to allow all objects sharing the same model to be loaded based on this definition
 
+Return: The generated class to be copy pasted
 
-In addition if your adding a weapon, you need to add its model name to "logistics_weapons" along with a list of blacklisted vehicles its not allowed on (usually empty array)
-* Example:
-`["B_static_AT_F" call _classNameToModel, []]` (no unique blacklisted vehicles)
-* Example 2:
-`["B_Mortar_01_F" call _classNameToModel, ["C_Boat_Civil_01_F" call _classNameToModel, "B_Boat_Transport_01_F" call _classNameToModel, "C_Boat_Transport_02_F" call _classNameToModel]]`
-(this mortar is not allowed on boats, so we added the boats to the blacklist)
+#### **Example**
+assign the vehicle and cargo to global variables using `Test_vehicle = cursorObject;` and `Test_cargo = cursorObject;` respectivly.
+
+```sqf
+[
+    Test_vehicle
+    , Test_cargo
+    , [
+        [0,0,0]
+        ,[0,0,0]
+        ,2
+        ,false
+        ,0
+    ], true
+] call A3A_Logistics_fnc_generateCargoOffset;
+```
+adjust the offset rotation and size as needed.
+
+#### Notes
+* The blacklist has to be manually populated
+* Recoil typically should be under `1000` unless the weapon points upwards
+* Boats should not be allowed to carry mortars.
+* Helicopters should not be allowed to carry weapons
