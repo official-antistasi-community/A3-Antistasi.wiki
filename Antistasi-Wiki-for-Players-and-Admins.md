@@ -5,11 +5,6 @@ To be honest, the standards are low and we try to keep the information in this p
 So if there still is something you don't understand, please try to educate yourself before asking.<br/>
 Thank you for your understanding.
 
-## [General Information & FAQ](https://github.com/official-antistasi-community/A3-Antistasi/wiki/General-information)
-Usually when you are here, you already know what Antistasi is. At least to a certain degree.
-Nevertheless, we have collected a hand full of small points in addition to the readme. Nothing special and it certainly needs an overhaul. But for now it is what it is.<br/>
-Click the subtitle to get to the page.
-
 ## [The History of Antistasi](https://github.com/official-antistasi-community/A3-Antistasi/wiki/History-of-Antistasi)
 Antistasi has a long history of development. Starting from Barbolani - the original creator, over the old Community Dev Team to the current Community Dev Team.<br/>
 There are very different versions from us and even a ton more from external creatory.<br/>
