@@ -25,7 +25,7 @@ Even though there is a smaller statistical chance for you to be here to contribu
 Currently it's not much but it should be expanded in the future.<br/>
 Click the subtitle to get to the page.
 
-## [Function & Folder Library](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Function-&-Folder-Library)
+## [Function & Folder Library](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Addon-Functions-&-Folders-Library)
 When we have time, which is basically never, we try to get together some additional documentation that lays out the folder structure as well as important functions within Antistasi.
 The data that's currently in there will need an overhaul as we are currently converting Antistasi from a Mission to a Mod, which of course changes a lot.<br/>
 Nevertheless, feel free to check it out or even expend the knowledge. <br/>
