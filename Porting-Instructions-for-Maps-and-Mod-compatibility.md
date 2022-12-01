@@ -18,7 +18,7 @@ We have already looked at a ton of maps anc collected the feedback. Here you can
 ### Setting up the NavGrid
 All maps need a custom navigation grid used for spawning vehicles and directing convoys.<br/>
 Quick start guide and generation can be found on [Street Artist Generation](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Street-Artist-Generation).<br/>
-See [Steet Artist Editor](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Street-Artist-Editor) for A3-Antistasi navGrid Guidelines (and GIFs!).<br/>
+See [Street Artist Editor](https://github.com/official-antistasi-community/A3-Antistasi/wiki/Street-Artist-Editor) for A3-Antistasi navGrid Guidelines (and GIFs!).<br/>
 
 ### Setting up the mission.sqm
 Of course not only the navGrid has to be prepared, but also the mission in itself.<br/>
