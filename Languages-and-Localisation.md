@@ -77,4 +77,4 @@ Our example now looks like this.
 
 
 ### Note
-Whilst we will make an effort to verify the translations provided, it relies on user input and cannot be guaranteed. If you find any problems, please [raise an issue!](https://github.com/official-antistasi-community/A3-Antistasi-1.4/issues)
+Whilst we will make an effort to verify the translations provided, it relies on user input and cannot be guaranteed. If you find any problems, please [raise an issue!](https://github.com/official-antistasi-community/A3-Antistasi/issues)
