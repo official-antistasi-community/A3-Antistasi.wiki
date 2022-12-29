@@ -1,3 +1,10 @@
+# PLEASE USE THE [ANTISTASI GUIDE](https://antistasi.de/guide)  - THIS WIKI WILL SOON VANISH AS ALL INFORMATION HAS BEEN PORTED OVER
+
+
+
+***
+
+
 # Welcome to the Antistasi Wiki!
 
 **This wiki is currently work in progress and will most likely not contain all informations you look for.**
