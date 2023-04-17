@@ -50,7 +50,7 @@ Run as local. Spawns a loaded, loading enabled, loot box the same way they spawn
 private _faction = A3A_faction_occ;
 private _boxX = (_faction get "ammobox")createVehicle getPos Player;
 [_boxX] spawn A3A_fnc_fillLootCrate;
-_boxX call A3A_fnc_logistics_addLoadAction;
+[_boxX] call A3A_fnc_logistics_addLoadAction;
 ```
 
 ### JNL Position Grabber
