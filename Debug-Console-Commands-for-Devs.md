@@ -160,3 +160,17 @@ private _fnc_drawLineMarker = {
 ```
 
 ![image](https://user-images.githubusercontent.com/50651578/190863144-68a7f8da-6035-4e89-b7ce-0dc5907faaeb.png)
+
+### Make an object a lootbox
+Run as Global. Adds an object to the utilityHashMap to make it a lootcrate.
+Format is:
+Object classname, Price for buy menu, icon, icon, [flags]
+```sqf
+A3A_utilityItemHM set [typeOf cursorObject, [typeOf cursorObject, 0, "lootbox", "gear", ["move", "loot"]]]
+```
+
+### Init objects
+Run as local. Runs the init code for the object.
+```sqf
+[cursorObject] call A3A_fnc_initObject;
+```
