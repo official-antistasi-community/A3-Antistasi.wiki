@@ -174,3 +174,9 @@ Run as local. Runs the init code for the object.
 ```sqf
 [cursorObject] call A3A_fnc_initObject;
 ```
+
+### Create an object as a lootcrate
+```sqf
+[cursorObject, 99999] remoteExec ["setMaxLoad", 2];
+[cursorObject] remoteExec ["A3A_fnc_initLootToCrate", 0, cursorObject]
+```
